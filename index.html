@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta name="description" content="Offline multi-subject CBT platform: practice built-in examinations, create examinations from PDF/DOCX/TXT or pasted text, use topic-aware reference sheets and review saved examination history." />
+  <title>CBT Examination Platform</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       GLOBAL NAVIGATION (hidden during an examination)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <header class="app-nav" id="app-nav">
+    <div class="container app-nav-inner">
+      <button type="button" class="brand brand-btn" id="brand-home" data-view="dashboard" aria-label="CBT Examination Platform — Dashboard">
+        <span class="brand-mark" aria-hidden="true">CBT</span>
+        <span class="brand-text">CBT Examination Platform</span>
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <button type="button" class="nav-btn" data-view="dashboard">Dashboard</button>
+        <button type="button" class="nav-btn" data-view="exams">Available Examinations</button>
+        <button type="button" class="nav-btn" data-view="create">Create Examination</button>
+        <button type="button" class="nav-btn" data-view="history">Examination History</button>
+        <button type="button" class="nav-btn" data-view="results">Results</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="app-main">
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         DASHBOARD
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-dashboard" class="view" aria-labelledby="dashboard-title" hidden>
+      <div class="container view-main">
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">Dashboard</p>
+            <h1 id="dashboard-title">Your CBT Dashboard</h1>
+            <p class="page-sub">Practice with built-in examinations or create your own from a PDF, DOCX, TXT or pasted question paper.</p>
+          </div>
+          <div class="page-head-actions">
+            <button type="button" class="btn btn-primary" data-view="exams">BROWSE EXAMINATIONS</button>
+            <button type="button" class="btn btn-outline" data-view="create">CREATE EXAMINATION</button>
+          </div>
+        </div>
+
+        <div class="dash-stats" role="list" aria-label="Overview">
+          <div class="dash-stat" role="listitem">
+            <span class="dash-stat-label">Available Exams</span>
+            <span class="dash-stat-value" id="dash-exams-count">0</span>
+            <span class="dash-stat-note" id="dash-exams-note">Built-in and custom</span>
+          </div>
+          <div class="dash-stat" role="listitem">
+            <span class="dash-stat-label">Total Attempts</span>
+            <span class="dash-stat-value" id="dash-attempts">0</span>
+            <span class="dash-stat-note">Completed examinations</span>
+          </div>
+          <div class="dash-stat" role="listitem">
+            <span class="dash-stat-label">Best Score</span>
+            <span class="dash-stat-value" id="dash-best">—</span>
+            <span class="dash-stat-note" id="dash-best-note">No attempts yet</span>
+          </div>
+          <div class="dash-stat" role="listitem">
+            <span class="dash-stat-label">Recent Average</span>
+            <span class="dash-stat-value" id="dash-average">—</span>
+            <span class="dash-stat-note">Last 5 attempts</span>
+          </div>
+        </div>
+
+        <div class="dash-grid">
+          <section class="panel dash-panel" aria-labelledby="dash-exams-title">
+            <div class="panel-head">
+              <h2 id="dash-exams-title">Available Examinations</h2>
+              <button type="button" class="btn btn-outline btn-sm" data-view="exams">VIEW ALL</button>
+            </div>
+            <div id="dash-exams" class="dash-exam-list"></div>
+          </section>
+
+          <section class="panel dash-panel" aria-labelledby="dash-perf-title">
+            <div class="panel-head">
+              <h2 id="dash-perf-title">Recent Performance</h2>
+              <span class="panel-note">Last 6 attempts</span>
+            </div>
+            <div id="dash-performance"></div>
+          </section>
+        </div>
+
+        <section class="panel dash-panel dash-recent-panel" aria-labelledby="dash-recent-title">
+          <div class="panel-head">
+            <h2 id="dash-recent-title">Recent Attempts</h2>
+            <button type="button" class="btn btn-outline btn-sm" data-view="history">EXAMINATION HISTORY</button>
+          </div>
+          <div id="dash-recent"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         AVAILABLE EXAMINATIONS
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-exams" class="view" aria-labelledby="exams-title" hidden>
+      <div class="container view-main">
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">Available Examinations</p>
+            <h1 id="exams-title">Choose an Examination</h1>
+            <p class="page-sub">Select any examination to see its details, set your timer and begin. Built-in and custom examinations appear together.</p>
+          </div>
+        </div>
+
+        <div class="exam-toolbar">
+          <div class="chip-row" id="exam-filters" role="group" aria-label="Filter examinations by subject"></div>
+          <span class="exam-count" id="exam-count"></span>
+        </div>
+
+        <div class="exam-grid" id="exam-list"></div>
+        <div id="exam-empty" class="panel empty-state" hidden>
+          <p>No examinations match this subject filter.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         CREATE EXAMINATION
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-create" class="view" aria-labelledby="create-title" hidden>
+      <div class="container view-main">
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">Create Examination</p>
+            <h1 id="create-title">Create an Examination</h1>
+            <p class="page-sub">Upload a PDF, DOCX or TXT question paper, or paste the text. Questions, options, answers and explanations are extracted for you to review and edit before saving.</p>
+          </div>
+        </div>
+
+        <section class="panel form-panel" aria-labelledby="details-title">
+          <h2 class="panel-title" id="details-title">1 &middot; Examination Details</h2>
+          <div class="form-grid">
+            <div class="field is-full">
+              <label for="create-title-input">Examination title</label>
+              <input id="create-title-input" type="text" maxlength="120" placeholder="e.g. Biology Mock Test 1" autocomplete="off" />
+              <span class="field-hint">Leave blank to use a title detected in your text.</span>
+            </div>
+            <div class="field">
+              <label for="create-subject">Subject</label>
+              <select id="create-subject">
+                <option value="">Detect from text&hellip;</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Biology">Biology</option>
+                <option value="Physics">Physics</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="English Language">English Language</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="create-topic">Topic</label>
+              <input id="create-topic" type="text" maxlength="100" placeholder="e.g. Cell Biology" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="create-duration">Default duration (minutes)</label>
+              <input id="create-duration" type="number" min="1" max="300" step="1" inputmode="numeric" placeholder="30" />
+              <span class="field-hint">Candidates can still choose another duration before starting.</span>
+            </div>
+            <div class="field">
+              <label for="create-description">Short description (optional)</label>
+              <input id="create-description" type="text" maxlength="220" placeholder="Shown on the examination card" autocomplete="off" />
+            </div>
+            <div class="field is-full">
+              <label for="create-ref-note">Custom reference notes (optional)</label>
+              <textarea id="create-ref-note" rows="3" placeholder="Add any formulae, constants, definitions or notes candidates may view in the Reference Sheet during this examination."></textarea>
+              <span class="field-hint">General reference material only &mdash; never answers or explanations. Relevant sections are also generated automatically from the subject and topics in your questions.</span>
+            </div>
+            <div class="field is-full">
+              <label class="checkbox-row" for="create-ref-enabled">
+                <input id="create-ref-enabled" type="checkbox" checked />
+                <span><strong>Enable the Reference Sheet for this examination</strong><br /><span class="field-hint">Candidates can open and close a Reference Sheet during the examination. It never shows answers or explanations.</span></span>
+              </label>
+            </div>
+            <div class="field">
+              <label for="create-marks">Marks per question</label>
+              <input id="create-marks" type="number" min="1" max="20" step="1" inputmode="numeric" value="1" />
+              <span class="field-hint">Each question earns this many marks when answered correctly.</span>
+            </div>
+            <div class="field create-options-field">
+              <label class="checkbox-row" for="create-calc-enabled">
+                <input id="create-calc-enabled" type="checkbox" checked />
+                <span><strong>Enable the Practice calculator</strong><br /><span class="field-hint">An on-screen learning calculator, separate from the Reference Sheet.</span></span>
+              </label>
+              <label class="checkbox-row" for="create-randomise">
+                <input id="create-randomise" type="checkbox" />
+                <span><strong>Randomise question order</strong><br /><span class="field-hint">Shuffles the saved question order once when the examination is generated.</span></span>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel form-panel" aria-labelledby="source-title">
+          <h2 class="panel-title" id="source-title">2 &middot; Question Paper</h2>
+          <div class="tabs" role="tablist" aria-label="Question paper source">
+            <button type="button" class="tab-btn is-active" id="tab-paste" role="tab" aria-selected="true" aria-controls="panel-paste">Paste Text</button>
+            <button type="button" class="tab-btn" id="tab-upload" role="tab" aria-selected="false" aria-controls="panel-upload">Upload File (PDF, DOCX, TXT)</button>
+          </div>
+          <div id="panel-paste" class="tab-panel" role="tabpanel" aria-labelledby="tab-paste">
+            <label class="sr-only" for="source-text">Question paper text</label>
+            <textarea id="source-text" class="source-textarea" spellcheck="false" placeholder="Paste the examination here..."></textarea>
+            <p class="source-format-hint">
+              Supported: numbered questions (<code>1.</code>, <code>Q1)</code>, <code>Question 1</code>), options on separate or inline lines (<code>A.</code> &hellip; <code>D.</code>), inline <code>Answer: B</code> / <code>Explanation: &hellip;</code>, and separate answer-key or explanation sections (including tables such as <code>| 1 | B | 21 | B |</code>). Missing answers are flagged &mdash; never guessed.
+            </p>
+            <div class="create-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="load-sample-btn">LOAD SAMPLE TEXT</button>
+              <button type="button" class="btn btn-outline btn-sm" id="clear-source-btn">CLEAR</button>
+            </div>
+          </div>
+          <div id="panel-upload" class="tab-panel" role="tabpanel" aria-labelledby="tab-upload" hidden>
+            <div class="upload-box">
+              <p class="upload-title">Upload a question paper</p>
+              <p class="field-hint">PDF (text-based), DOCX or TXT. Scanned/image-only PDFs are not supported &mdash; paste the text instead.</p>
+              <input id="source-file" type="file" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" />
+              <p class="upload-status" id="upload-status" role="status"></p>
+            </div>
+          </div>
+          <div class="create-actions">
+            <button type="button" class="btn btn-primary" id="extract-btn">EXTRACT QUESTIONS</button>
+          </div>
+          <p class="create-error" id="extract-error" role="alert" hidden></p>
+        </section>
+
+        <section class="panel parse-summary" id="parse-summary" aria-labelledby="parse-summary-title" hidden>
+          <div class="panel-head">
+            <h2 id="parse-summary-title">Extraction Summary</h2>
+            <span class="panel-note" id="parse-note"></span>
+          </div>
+          <div class="summary-chips" id="parse-chips"></div>
+        </section>
+
+        <section id="editor-section" hidden aria-labelledby="editor-title">
+          <div class="section-head">
+            <div>
+              <h2 id="editor-title">3 &middot; Review Extracted Questions</h2>
+              <p class="page-sub">Everything below is editable. Fix flagged items before generating the examination. Blank explanations receive a clearly-labelled AI-generated explanation when saved.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="add-question-btn">+ ADD QUESTION</button>
+          </div>
+          <div id="editor-list" class="editor-list"></div>
+        </section>
+
+        <section class="panel generate-bar" id="generate-section" hidden>
+          <div>
+            <h2 class="panel-title">4 &middot; Save Examination</h2>
+            <p class="field-hint">Review the questions above, then generate the examination. It will be saved on this device and added to Available Examinations.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="generate-btn">GENERATE EXAMINATION</button>
+        </section>
+        <div class="create-errors" id="create-errors" role="alert" hidden></div>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         EXAMINATION HISTORY
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-history" class="view" aria-labelledby="history-title" hidden>
+      <div class="container view-main">
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">Examination History</p>
+            <h1 id="history-title">Examination History</h1>
+            <p class="page-sub">Every completed attempt is saved automatically on this device. Open a result to review it, select two attempts to compare them, or delete attempts you no longer need.</p>
+          </div>
+        </div>
+
+        <div class="compare-bar" id="compare-bar" hidden>
+          <p id="compare-status">Select two attempts to compare them.</p>
+          <div class="compare-bar-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="compare-btn" disabled>COMPARE SELECTED</button>
+            <button type="button" class="btn btn-outline btn-sm" id="compare-clear-btn">CLEAR SELECTION</button>
+          </div>
+        </div>
+
+        <div id="history-list" class="history-list"></div>
+        <div id="history-empty" class="panel empty-state" hidden>
+          <p>No completed examinations yet. Finish an examination and your results will appear here automatically.</p>
+          <button type="button" class="btn btn-primary" data-view="exams">BROWSE EXAMINATIONS</button>
+        </div>
+
+        <section class="panel compare-panel" id="compare-panel" aria-labelledby="compare-title" hidden>
+          <div class="panel-head">
+            <h2 id="compare-title">Attempt Comparison</h2>
+            <button type="button" class="btn btn-outline btn-sm" id="compare-close-btn">CLOSE COMPARISON</button>
+          </div>
+          <div id="compare-body"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         PRE-EXAMINATION START SCREEN (details + timer configuration)
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-start" class="view" aria-labelledby="start-title" hidden>
+      <div class="container start-main">
+        <div class="start-hero">
+          <p class="eyebrow" id="start-eyebrow"></p>
+          <h1 id="start-title"></h1>
+          <p class="start-subtitle" id="start-subtitle"></p>
+          <p class="start-ref" id="start-ref"></p>
+        </div>
+
+        <div class="meta-grid" role="list" aria-label="Examination details">
+          <div class="meta-card" role="listitem">
+            <span class="meta-label">Total Questions</span>
+            <span class="meta-value" id="start-total">0</span>
+          </div>
+          <div class="meta-card" role="listitem">
+            <span class="meta-label">Examination Duration</span>
+            <span class="meta-value"><span id="start-duration-value">0</span> <small>minutes</small></span>
+          </div>
+          <div class="meta-card" role="listitem">
+            <span class="meta-label">Total Marks</span>
+            <span class="meta-value" id="start-marks">0</span>
+          </div>
+          <div class="meta-card" role="listitem">
+            <span class="meta-label">Marks per Question</span>
+            <span class="meta-value"><span id="start-marks-per-q">1</span> <small id="start-marks-unit">mark</small></span>
+          </div>
+        </div>
+
+        <div class="start-columns">
+          <section class="panel instructions" aria-labelledby="instructions-title">
+            <h2 id="instructions-title">Examination Instructions</h2>
+            <ol class="instruction-list">
+              <li>This examination contains <strong><span class="js-qcount">0</span> multiple-choice objective questions</strong> on <span class="js-topic"></span>.</li>
+              <li>Each question carries <strong><span id="start-marks-label">1 mark</span></strong>. The total mark for the examination is <strong><span id="start-total-marks-2">0</span></strong>.</li>
+              <li>Each question has <strong>four options (A, B, C and D)</strong>. Only <strong>one</strong> option is correct.</li>
+              <li>The examination lasts <strong><span class="js-duration">0 minutes</span></strong>. The countdown starts immediately when you click <strong>START EXAMINATION</strong>.</li>
+              <li>Answer one question at a time. Use <strong>PREVIOUS</strong> and <strong>NEXT</strong>, or click any number in the question navigation panel, to move between questions.</li>
+              <li>You may skip a question and return to it later. You may also change your answer at any time before you submit.</li>
+              <li>Every answer is saved automatically. Questions left unanswered will be marked <strong>incorrect</strong>.</li>
+              <li id="start-multi-li" hidden>This mock has four subject tabs &mdash; Use of English, Chemistry, Physics and Biology (40 questions each). Switching tabs keeps every answer and the shared countdown keeps running.</li>
+              <li id="start-ref-li">You may open the <strong>Reference Sheet</strong> at any time during the examination. It contains general formulae and notes only &mdash; never answers.</li>
+              <li id="start-calc-li" hidden>An on-screen <strong>Practice calculator</strong> is available from the examination header. It is a learning feature only and is not permission to bring a personal calculator into an official examination. The countdown keeps running while it is open.</li>
+              <li>The examination is submitted <strong>automatically</strong> when the timer reaches <strong>00:00</strong>.</li>
+              <li>If the page is refreshed or closed accidentally, your answers and the timer are preserved. The countdown continues from the original start time.</li>
+              <li>When the examination ends, your score is calculated automatically and a full review with explanations for all questions becomes available. Your attempt is saved in Examination History.</li>
+              <li>Do not use your textbook or any other aid while attempting the examination.</li>
+            </ol>
+          </section>
+
+          <aside class="panel start-side" aria-labelledby="candidate-info-title">
+            <h2 id="candidate-info-title">Examination Summary</h2>
+            <dl class="summary-list">
+              <div><dt>Subject</dt><dd id="start-sum-subject"></dd></div>
+              <div><dt>Topic</dt><dd id="start-sum-topic"></dd></div>
+              <div><dt>Style</dt><dd id="start-sum-style">JAMB CBT</dd></div>
+              <div><dt>Objective Questions</dt><dd id="start-sum-count"></dd></div>
+              <div><dt>Time Allowed</dt><dd id="start-sum-time"></dd></div>
+              <div><dt>Total Marks</dt><dd id="start-sum-marks"></dd></div>
+            </dl>
+            <p class="start-note" id="start-note"></p>
+          </aside>
+        </div>
+
+        <section class="panel config-panel" aria-labelledby="duration-title">
+          <h2 id="duration-title">Set Your Timer</h2>
+          <p class="config-hint">Choose how long you want for this examination. Pick a preset or enter a custom duration from 1 to 300 minutes. The countdown starts only when you click START EXAMINATION.</p>
+          <div class="preset-row" id="duration-presets" role="group" aria-label="Timer presets">
+            <button type="button" class="preset-btn" data-minutes="15">15 min</button>
+            <button type="button" class="preset-btn" data-minutes="30">30 min</button>
+            <button type="button" class="preset-btn" data-minutes="45">45 min</button>
+            <button type="button" class="preset-btn" data-minutes="60">60 min</button>
+            <button type="button" class="preset-btn" data-minutes="90">90 min</button>
+          </div>
+          <div class="custom-duration">
+            <label for="custom-duration">Custom minutes</label>
+            <input id="custom-duration" type="number" min="1" max="300" step="1" inputmode="numeric" placeholder="e.g. 50" />
+            <button type="button" class="btn btn-outline" id="apply-custom-duration">SET CUSTOM</button>
+          </div>
+          <p class="config-feedback" id="duration-feedback" role="status"></p>
+          <div class="candidate-field">
+            <label for="candidate-name">Candidate display name <span>(optional, stored only on this device)</span></label>
+            <input id="candidate-name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Ada O." aria-describedby="candidate-name-hint" />
+            <p class="field-hint" id="candidate-name-hint">Shown in the examination header and saved with your attempt. Leave blank to remain anonymous.</p>
+          </div>
+        </section>
+
+        <section class="panel start-ref-box" id="start-ref-box" aria-label="Reference sheet availability">
+          <span class="ref-pill" id="start-ref-pill">REFERENCE SHEET</span>
+          <div class="start-ref-copy">
+            <p class="start-ref-title" id="start-ref-title"></p>
+            <p class="start-ref-text" id="start-ref-text"></p>
+          </div>
+        </section>
+
+        <div class="start-cta">
+          <button type="button" id="start-btn" class="btn btn-primary btn-xl">START EXAMINATION</button>
+          <p class="start-cta-note" id="start-cta-note"></p>
+          <button type="button" class="btn btn-outline" id="start-back-btn">BACK TO AVAILABLE EXAMINATIONS</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         EXAMINATION SCREEN
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-exam" class="view screen-exam" aria-label="Examination in progress" hidden>
+      <header class="exam-header">
+        <div class="exam-header-inner">
+          <div class="exam-id">
+            <div class="exam-id-text">
+              <p class="exam-id-title" id="exam-title"></p>
+              <p class="exam-id-sub" id="exam-sub"></p>
+              <p class="exam-candidate" id="exam-candidate" hidden></p>
+            </div>
+            <div class="exam-header-actions">
+              <button type="button" id="reference-btn" class="btn btn-ref" aria-haspopup="dialog" aria-expanded="false">REFERENCE SHEET</button>
+              <button type="button" id="calculator-btn" class="btn btn-calc" aria-haspopup="dialog" aria-expanded="false" aria-label="Open Practice calculator">
+                <svg class="calc-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+                  <rect x="4" y="2.5" width="16" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <rect x="7" y="6" width="10" height="3.5" rx="0.8" fill="currentColor"></rect>
+                  <circle cx="8.5" cy="13" r="1.1" fill="currentColor"></circle>
+                  <circle cx="12" cy="13" r="1.1" fill="currentColor"></circle>
+                  <circle cx="15.5" cy="13" r="1.1" fill="currentColor"></circle>
+                  <circle cx="8.5" cy="17" r="1.1" fill="currentColor"></circle>
+                  <circle cx="12" cy="17" r="1.1" fill="currentColor"></circle>
+                  <circle cx="15.5" cy="17" r="1.1" fill="currentColor"></circle>
+                </svg>
+                <span class="btn-calc-label">PRACTICE CALC</span>
+              </button>
+              <button type="button" id="header-submit-btn" class="btn btn-danger btn-header-submit">SUBMIT / END</button>
+            </div>
+          </div>
+          <div class="exam-stats" role="group" aria-label="Examination status">
+            <div class="stat stat-timer" id="timer-stat">
+              <span class="stat-label">Time Left</span>
+              <span class="stat-value" id="timer" aria-live="off">00:00</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Question</span>
+              <span class="stat-value"><span id="stat-q">1</span><span class="stat-of">/<span id="stat-total">0</span></span></span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Answered</span>
+              <span class="stat-value" id="stat-answered">0</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Remaining</span>
+              <span class="stat-value" id="stat-remaining">0</span>
+            </div>
+          </div>
+        </div>
+        <div class="exam-subject-bar" id="exam-subject-bar" hidden>
+          <div class="subject-tabs" id="subject-tabs" role="tablist" aria-label="Examination subjects"></div>
+        </div>
+        <div class="exam-progress" role="presentation">
+          <div class="exam-progress-bar" id="answered-progress"></div>
+        </div>
+      </header>
+
+      <div id="exam-alert" class="exam-alert" role="alert" hidden>
+        <span id="exam-alert-text"></span>
+        <button type="button" class="exam-alert-close" id="exam-alert-close" aria-label="Dismiss notification">&times;</button>
+      </div>
+
+      <div class="exam-layout">
+        <section class="question-card" aria-labelledby="q-text">
+          <div class="question-meta">
+            <span class="question-count" id="q-count">QUESTION 1</span>
+            <div class="question-meta-right">
+              <span class="question-topic" id="q-topic"></span>
+              <button type="button" id="flag-btn" class="btn-flag" aria-pressed="false" title="Mark this question to revisit before you submit">
+                <span class="flag-icon" aria-hidden="true">&#9873;</span>
+                <span id="flag-btn-label">MARK FOR REVIEW</span>
+              </button>
+            </div>
+          </div>
+
+          <section class="passage-panel" id="passage-panel" aria-label="Reading passage" hidden></section>
+
+          <h2 class="question-text" id="q-text" tabindex="-1"></h2>
+
+          <div class="options" id="options" role="radiogroup" aria-labelledby="q-text"></div>
+
+          <p class="question-hint">
+            Select one option. Your answer is saved immediately and can be changed before submission.
+            <span class="question-hint-keys">Keyboard: <kbd>A</kbd>&ndash;<kbd>D</kbd> choose &middot; <kbd>N</kbd> next &middot; <kbd>P</kbd> previous</span>
+          </p>
+
+          <div class="question-actions">
+            <button type="button" id="prev-btn" class="btn btn-outline">&larr; PREVIOUS</button>
+            <button type="button" id="next-btn" class="btn btn-primary">NEXT &rarr;</button>
+            <button type="button" id="submit-exam-btn" class="btn btn-danger">SUBMIT EXAMINATION</button>
+          </div>
+        </section>
+
+        <aside class="panel palette" aria-labelledby="palette-title">
+          <div class="palette-head">
+            <h2 id="palette-title">Question Navigation</h2>
+            <p class="palette-note">Click a number to jump directly to that question.</p>
+          </div>
+
+          <ul class="legend" aria-label="Navigation colour key">
+            <li><span class="legend-swatch swatch-grey" aria-hidden="true"></span>Unanswered</li>
+            <li><span class="legend-swatch swatch-blue" aria-hidden="true"></span>Currently viewing</li>
+            <li><span class="legend-swatch swatch-green" aria-hidden="true"></span>Answered</li>
+            <li><span class="legend-swatch swatch-orange" aria-hidden="true"></span>Visited, not answered</li>
+            <li><span class="legend-swatch swatch-flagged" aria-hidden="true"></span>Marked for review</li>
+          </ul>
+
+          <div class="palette-grid" id="palette-grid" role="group" aria-label="Question numbers"></div>
+
+          <div class="palette-foot">
+            <div class="palette-counts">
+              <span><i class="dot dot-green" aria-hidden="true"></i>Answered: <strong id="palette-answered">0</strong></span>
+              <span><i class="dot dot-grey" aria-hidden="true"></i>Unanswered: <strong id="palette-unanswered">0</strong></span>
+              <span><i class="dot dot-amber" aria-hidden="true"></i>Flagged: <strong id="palette-flagged">0</strong></span>
+            </div>
+            <button type="button" id="submit-exam-side" class="btn btn-danger btn-block">SUBMIT EXAMINATION</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═════════════════════════════════════════════════════════════════════
+         RESULTS SCREEN
+         ═════════════════════════════════════════════════════════════════════ -->
+    <section id="screen-results" class="view" aria-labelledby="results-title-main" hidden>
+      <div class="container results-main">
+        <div id="results-loading" class="panel loading-panel" hidden>
+          <p>Marking your examination and preparing your results&hellip;</p>
+        </div>
+
+        <div id="results-empty" class="panel empty-state results-empty" hidden>
+          <h1 id="results-empty-title">Results</h1>
+          <p>No results yet. Complete an examination and your score, answer review and history will appear here.</p>
+          <button type="button" class="btn btn-primary" data-view="exams">BROWSE EXAMINATIONS</button>
+        </div>
+
+        <div id="results-content" hidden>
+          <div class="results-head">
+            <p class="eyebrow" id="results-eyebrow"></p>
+            <h1 id="results-title-main">EXAMINATION RESULTS</h1>
+            <p class="results-sub" id="results-sub"></p>
+          </div>
+
+          <div id="results-banner" class="results-banner" hidden></div>
+
+          <!-- Summary dashboard -->
+          <section class="dashboard" aria-label="Performance summary">
+            <div class="score-card panel">
+              <div class="score-ring">
+                <svg viewBox="0 0 140 140" role="img" aria-labelledby="ring-title">
+                  <title id="ring-title">Percentage score</title>
+                  <circle class="ring-track" cx="70" cy="70" r="58"></circle>
+                  <circle class="ring-value" id="ring-value" cx="70" cy="70" r="58"></circle>
+                </svg>
+                <div class="score-ring-center">
+                  <span class="score-fraction" id="score-fraction">0/0</span>
+                  <span class="score-caption">Score</span>
+                </div>
+              </div>
+              <div class="score-meta">
+                <p class="score-percent"><span id="score-percent">0%</span> <small>Percentage score</small></p>
+              </div>
+              <p class="score-band" id="score-band"></p>
+            </div>
+
+            <div class="stat-grid">
+              <div class="stat-card stat-card-green">
+                <span class="stat-card-label">Correct</span>
+                <span class="stat-card-value" id="res-correct">0</span>
+                <span class="stat-card-note" id="res-correct-note">1 mark each</span>
+              </div>
+              <div class="stat-card stat-card-red">
+                <span class="stat-card-label">Incorrect</span>
+                <span class="stat-card-value" id="res-incorrect">0</span>
+                <span class="stat-card-note">Answered wrongly</span>
+              </div>
+              <div class="stat-card stat-card-grey">
+                <span class="stat-card-label">Unanswered</span>
+                <span class="stat-card-value" id="res-unanswered">0</span>
+                <span class="stat-card-note">No mark awarded</span>
+              </div>
+              <div class="stat-card stat-card-blue">
+                <span class="stat-card-label">Total Score</span>
+                <span class="stat-card-value" id="res-score">0/0</span>
+                <span class="stat-card-note" id="res-score-note">Out of 0 marks</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card-label">Time Used</span>
+                <span class="stat-card-value stat-card-time" id="res-time-used">00:00</span>
+                <span class="stat-card-note" id="res-time-allowed-note">Of 00:00 allowed</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card-label">Time Remaining</span>
+                <span class="stat-card-value stat-card-time" id="res-time-left">00:00</span>
+                <span class="stat-card-note">At submission</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card-label">Time Allowed</span>
+                <span class="stat-card-value stat-card-time" id="res-time-allowed">00:00</span>
+                <span class="stat-card-note">Chosen before start</span>
+              </div>
+              <div class="stat-card stat-card-date">
+                <span class="stat-card-label">Exam Date</span>
+                <span class="stat-card-value" id="res-date">&mdash;</span>
+                <span class="stat-card-note" id="res-date-time">&mdash;</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel subject-results-panel" id="subject-results-panel" aria-labelledby="subject-results-title" hidden>
+            <div class="panel-head">
+              <h2 id="subject-results-title">Subject Scores</h2>
+              <span class="panel-note" id="subject-results-note"></span>
+            </div>
+            <div class="subject-results-grid" id="subject-results-grid"></div>
+          </section>
+
+          <section class="panel performance" aria-labelledby="performance-title">
+            <div class="performance-head">
+              <h2 id="performance-title">Overall Performance</h2>
+              <span class="performance-figure" id="performance-figure">0 / 0 marks (0%)</span>
+            </div>
+            <div class="performance-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="performance-bar" aria-label="Percentage score">
+              <div class="performance-fill" id="performance-fill"></div>
+            </div>
+            <div class="performance-key">
+              <span><i class="dot dot-green" aria-hidden="true"></i>Correct: <strong id="key-correct">0</strong></span>
+              <span><i class="dot dot-red" aria-hidden="true"></i>Incorrect: <strong id="key-wrong">0</strong></span>
+              <span><i class="dot dot-grey" aria-hidden="true"></i>Unanswered: <strong id="key-unanswered">0</strong></span>
+            </div>
+          </section>
+
+          <div class="results-actions">
+            <button type="button" class="btn btn-primary" id="review-answers-btn">REVIEW YOUR ANSWERS</button>
+            <button type="button" class="btn btn-outline" id="retake-btn-top">RETAKE EXAMINATION</button>
+            <button type="button" class="btn btn-outline" id="history-btn-top">EXAMINATION HISTORY</button>
+            <button type="button" class="btn btn-outline" id="dashboard-btn-top">DASHBOARD</button>
+          </div>
+
+          <!-- Review -->
+          <section class="review" id="review" aria-labelledby="review-title">
+            <div class="review-head">
+              <h2 id="review-title">REVIEW YOUR ANSWERS</h2>
+              <p class="review-intro">
+                Every question is shown below with the correct answer, your answer and an explanation.
+                Green indicates the correct answer, red indicates an incorrect answer you selected, and
+                grey indicates a question you left unanswered.
+              </p>
+            </div>
+
+            <div class="review-subject-tabs" id="review-subject-tabs" role="tablist" aria-label="Review by subject" hidden></div>
+
+            <div class="review-filters" role="group" aria-label="Filter questions in the review">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+                All Questions <span class="filter-count" id="count-all">0</span>
+              </button>
+              <button type="button" class="filter-btn" data-filter="incorrect" aria-pressed="false">
+                Incorrect Only <span class="filter-count" id="count-incorrect">0</span>
+              </button>
+              <button type="button" class="filter-btn" data-filter="unanswered" aria-pressed="false">
+                Unanswered <span class="filter-count" id="count-unanswered">0</span>
+              </button>
+            </div>
+
+            <div id="review-list" class="review-list"></div>
+            <div id="review-empty" class="panel empty-state" hidden>
+              <p id="review-empty-text">There are no questions to show for this filter.</p>
+            </div>
+          </section>
+
+          <div class="results-actions results-actions-bottom">
+            <button type="button" class="btn btn-primary" id="review-answers-btn-2">REVIEW YOUR ANSWERS</button>
+            <button type="button" class="btn btn-outline" id="retake-btn">RETAKE EXAMINATION</button>
+            <button type="button" class="btn btn-outline" id="history-btn">EXAMINATION HISTORY</button>
+            <button type="button" class="btn btn-outline" id="dashboard-btn">DASHBOARD</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p>CBT Examination Platform &middot; Offline multi-subject practice, custom examinations, reference sheets and saved history</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       SUBMISSION CONFIRMATION DIALOG
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="submit-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title" aria-describedby="submit-modal-desc">
+      <h2 id="submit-modal-title">Submit Examination</h2>
+      <p class="modal-question" id="submit-modal-desc">Are you sure you want to submit your examination?</p>
+
+      <div class="modal-stats">
+        <div class="modal-stat">
+          <span class="modal-stat-label">Questions answered</span>
+          <strong class="modal-stat-value" id="modal-answered">0</strong>
+        </div>
+        <div class="modal-stat">
+          <span class="modal-stat-label">Questions unanswered</span>
+          <strong class="modal-stat-value" id="modal-unanswered">0</strong>
+        </div>
+        <div class="modal-stat">
+          <span class="modal-stat-label">Questions remaining</span>
+          <strong class="modal-stat-value" id="modal-remaining">0</strong>
+        </div>
+        <div class="modal-stat modal-stat-flagged">
+          <span class="modal-stat-label">Flagged for review</span>
+          <strong class="modal-stat-value" id="modal-flagged">0</strong>
+        </div>
+      </div>
+
+      <div id="submit-subject-breakdown" class="submit-breakdown" aria-label="Answer counts by subject"></div>
+
+      <p class="modal-note">
+        Unanswered questions receive no mark. Once you confirm submission, your answers are locked and you will not be able to change them.
+      </p>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="modal-cancel">CANCEL</button>
+        <button type="button" class="btn btn-danger" id="modal-confirm">YES, SUBMIT EXAMINATION</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       REFERENCE SHEET DIALOG (general formulae / notes only — never answers)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="reference-modal" hidden>
+    <div class="modal modal-ref" role="dialog" aria-modal="true" aria-labelledby="reference-title" aria-describedby="reference-sub">
+      <div class="ref-modal-head">
+        <div>
+          <h2 id="reference-title">Reference Sheet</h2>
+          <p class="ref-modal-sub" id="reference-sub"></p>
+        </div>
+        <button type="button" class="icon-close" id="reference-close" aria-label="Close reference sheet">&times;</button>
+      </div>
+      <div class="ref-modal-body" id="reference-body" tabindex="0"></div>
+      <div class="ref-modal-foot">
+        <button type="button" class="btn btn-outline" id="reference-close-btn">CLOSE REFERENCE SHEET</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       PRACTICE CALCULATOR (on-screen learning feature only)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop calc-backdrop" id="calculator-modal" hidden>
+    <div class="modal modal-calc" role="dialog" aria-modal="true" aria-labelledby="calc-title" aria-describedby="calc-note">
+      <div class="calc-head">
+        <div>
+          <h2 id="calc-title">Practice calculator</h2>
+          <p class="calc-sub">On-screen learning tool &middot; works alongside the exam timer</p>
+        </div>
+        <button type="button" class="icon-close" id="calc-close" aria-label="Close practice calculator">&times;</button>
+      </div>
+      <div class="calc-display" aria-live="polite">
+        <span class="calc-expression" id="calc-expression"></span>
+        <output class="calc-result" id="calc-display">0</output>
+      </div>
+      <div class="calc-keys" id="calc-keys" role="group" aria-label="Practice calculator keys">
+        <button type="button" class="calc-key calc-key-fn" data-calc="clear" aria-label="Clear all">AC</button>
+        <button type="button" class="calc-key calc-key-fn" data-calc="back" aria-label="Backspace">&#9003;</button>
+        <button type="button" class="calc-key calc-key-fn" data-calc="sqrt" aria-label="Square root">&radic;</button>
+        <button type="button" class="calc-key calc-key-op" data-calc="/" aria-label="Divide">&divide;</button>
+        <button type="button" class="calc-key" data-calc="7">7</button>
+        <button type="button" class="calc-key" data-calc="8">8</button>
+        <button type="button" class="calc-key" data-calc="9">9</button>
+        <button type="button" class="calc-key calc-key-op" data-calc="*" aria-label="Multiply">&times;</button>
+        <button type="button" class="calc-key" data-calc="4">4</button>
+        <button type="button" class="calc-key" data-calc="5">5</button>
+        <button type="button" class="calc-key" data-calc="6">6</button>
+        <button type="button" class="calc-key calc-key-op" data-calc="-" aria-label="Subtract">&minus;</button>
+        <button type="button" class="calc-key" data-calc="1">1</button>
+        <button type="button" class="calc-key" data-calc="2">2</button>
+        <button type="button" class="calc-key" data-calc="3">3</button>
+        <button type="button" class="calc-key calc-key-op" data-calc="+" aria-label="Add">+</button>
+        <button type="button" class="calc-key calc-key-zero" data-calc="0">0</button>
+        <button type="button" class="calc-key" data-calc=".">.</button>
+        <button type="button" class="calc-key calc-key-eq" data-calc="=" aria-label="Equals">=</button>
+      </div>
+      <p class="calc-note" id="calc-note">
+        Practice calculator: a learning feature only. Personal calculators are among items prohibited in official examinations; before an actual UTME, follow the current official instructions. The exam countdown keeps running while this calculator is open.
+      </p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       GENERIC CONFIRMATION DIALOG
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="confirm-modal" hidden>
+    <div class="modal modal-confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc">
+      <h2 id="confirm-title">Please Confirm</h2>
+      <p class="modal-question" id="confirm-desc"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="confirm-cancel">CANCEL</button>
+        <button type="button" class="btn btn-danger" id="confirm-ok">CONFIRM</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast for brief status messages -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!--
+    Question banks contain questions + options only — NO answers.
+    Answer keys are deliberately NOT loaded here: js/app.js loads the key for an
+    examination only after submission, or when reviewing a submitted attempt
+    whose key has already been snapshotted into Examination History.
+  -->
+  <script src="data/questions.js"></script>
+  <script src="data/questions-practice2.js"></script>
+  <script src="data/questions-utme.js"></script>
+  <script src="data/exam-library.js"></script>
+  <script src="js/reference.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
