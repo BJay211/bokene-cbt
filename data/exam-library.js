@@ -16,12 +16,12 @@ window.BUILTIN_EXAMS = [
     title: "UTME Practice Mock \u2014 Four Subjects",
     subject: "Multi-Subject",
     subjects: ["Use of English", "Chemistry", "Physics", "Biology"],
-    topic: "Mixed UTME-style Practice",
+    topic: "2021 JAMB UTME Past Questions",
     description:
-      "A custom 160-question UTME-style practice mock with 40 questions each in Use of English, Chemistry, Physics and Biology. Original practice questions \u2014 not official JAMB past questions or the official JAMB subject distribution.",
-    sourceNote: "Original UTME-style practice questions \u2014 not official JAMB past questions.",
+      "A 160-question practice mock built from 2021 JAMB UTME past questions: 40 Use of English, 40 Chemistry, 40 Physics and 40 Biology questions, with answers and explanations. This is not the official JAMB subject distribution, and the mock is not affiliated with or endorsed by JAMB.",
+    sourceNote: "2021 JAMB UTME past questions and answers (public past-paper archives) \u2014 not affiliated with or endorsed by JAMB.",
     note:
-      "This is a custom 160-question UTME-style practice mock: 40 Use of English, 40 Chemistry, 40 Physics and 40 Biology questions, with one shared countdown and one mark per question. It is not an official JAMB examination and does not claim the official JAMB subject distribution (which is commonly reported as 60 Use of English questions and 40 in each of three other subjects). The on-screen Practice calculator is a learning feature only and is not permission to bring a personal calculator into an official examination.",
+      "This is a 160-question practice mock drawn from the 2021 JAMB UTME past papers: 40 Use of English, 40 Chemistry, 40 Physics and 40 Biology questions, with one shared countdown and one mark per question. The questions, options, answers and explanations were compiled from publicly available 2021 JAMB UTME past-paper archives and cross-checked across several sources; obvious typographical errors in the recalled papers have been corrected, and two clear answer-key errors in one archive (Physics Q23 and Biology Q39) were resolved in favour of the worked solutions. This mock is not affiliated with or endorsed by JAMB and does not claim the official JAMB subject distribution (which is commonly reported as 60 Use of English questions and 40 in each of three other subjects). The on-screen Practice calculator is a learning feature only and is not permission to bring a personal calculator into an official examination.",
     questionSet: "UTME_QUESTIONS",
     passageSet: "UTME_PASSAGES",
     keySet: "UTME_ANSWER_KEY",
@@ -32,7 +32,8 @@ window.BUILTIN_EXAMS = [
     referenceNote: "",
     calculatorEnabled: true,
     hideTopicDuringExam: true,
-    mockLabel: "UTME-style Mock"
+    mockLabel: "2021 JAMB UTME Past Questions",
+    subtitle: "2021 JAMB UTME PAST QUESTIONS \u00b7 160-QUESTION PRACTICE MOCK"
   },
   {
     id: "organic-chem-2",

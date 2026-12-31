@@ -1,10 +1,16 @@
 /*
- * UTME PRACTICE MOCK — FOUR SUBJECTS — QUESTION BANK (160 items)
+ * UTME PRACTICE MOCK — FOUR SUBJECTS — 2021 JAMB UTME PAST QUESTIONS (160 items)
  * -------------------------------------------------------------------------
- * Custom 160-question UTME-style practice mock: 40 questions each in
- * Use of English, Chemistry, Physics and Biology. Original practice
- * questions — not official JAMB past questions or the official JAMB
- * subject distribution. One mark per question.
+ * 160 questions selected from the 2021 JAMB UTME past papers: 40 each in
+ * Use of English, Chemistry, Physics and Biology. One mark per question.
+ *
+ * Compiled from publicly available 2021 JAMB UTME past-paper archives
+ * (primarily EduPadi, cross-checked against StepWise, Scorebeta, Myschool,
+ * Skolra and other public archives). Obvious typographical errors in the
+ * recalled papers and two clear answer-key errors (Physics Q23 and
+ * Biology Q39 in the archive numbering) have been corrected; see README.
+ *
+ * This is a practice mock and is not affiliated with or endorsed by JAMB.
  *
  * Question stems, passages and A–D options only. Correct answers and
  * explanations are kept separately in data/answer-key-utme.js, which is
@@ -16,7 +22,7 @@ window.UTME_PASSAGES = {
     "title": "Passage 1",
     "section": "Section A – Reading Comprehension",
     "instructions": "Read the passage and answer Questions 1–5.",
-    "html": "<p>Many communities depend on small businesses for employment and essential services. A neighbourhood shop may appear insignificant when compared with a large supermarket, yet it often provides goods to residents who cannot easily travel long distances. Small businesses also create opportunities for young people to learn practical skills. However, they face challenges such as limited capital, unreliable electricity and changing customer demand. Those that keep accurate records and treat customers fairly are often better prepared to survive difficult periods.</p>",
+    "html": "<p>Everyone is tired or fatigued at some time. The major cycle in your life is work, fatigue and rest in that order. Fatigue is characteristic of your body. It does not occur in a man-made machine which operates as long as its parts are intact and it has fuel. But your body, a living machine, has a definite limitation – its work continues, it gradually loses its responsiveness, becomes less irritable, turns out less work and finally may not respond at all. The feeling of fatigue usually expresses itself in three ways: first, there is a feeling of tiredness and a marked desire for rest. Second, efficiency is greatly reduced. Third, there may be definite physiological changes in your body, low blood pressure, loss of muscle tone, tremors, and poor muscular coordination, and in other ways. Fatigue, however, may express itself in many ways for there are many different forms of it. The fatigue of a student, for example, who has worked all evening on a difficult lesson, is different from that of a labourer who has worked all day at a back-breaking task, or that of a business executive who worries with the stress and strain of organisation.</p>",
     "questionRange": [
       1,
       5
@@ -27,7 +33,7 @@ window.UTME_PASSAGES = {
     "title": "Passage 2",
     "section": "Section A – Reading Comprehension",
     "instructions": "Read the passage and answer Questions 6–10.",
-    "html": "<p>Scientific knowledge grows when people observe carefully, ask questions and test possible explanations. An observation alone may suggest an idea, but it does not always prove that the idea is correct. A controlled experiment helps researchers compare results while limiting the influence of other factors. Even then, scientific conclusions may be revised when new evidence becomes available. This does not make science unreliable; rather, it shows that scientific knowledge is open to testing and improvement.</p>",
+    "html": "<p>It is normal in Nigeria to use proficiency in the use of English language as a barometer for evaluating the height of any person's educational attainment. Today, many teachers resort quite often to the use of vernacular in the teaching of their subjects. One is often dismayed at the incompetence of many teachers, even graduates in the use of English language. Throughout the colonial period, up to 1960, Nigerian formal education was patterned after the English system. The \"accent\" was on English and an educated Nigerian was one who was only African in colour but English in thought and culture. The ability to speak English fluently and if possible with an Oxford accent was the hallmark of excellence even if the speaker was empty of thought and ideas. In those days it was a serious offence for a secondary school boy or girl to \"laugh in the vernacular\". But we now swung to the other extreme. Nigerians would say they are not English people; some would say they did not specialise in English in the university. But the country has adopted the English language as its official language, the language of instruction at schools, parliamentary proceedings, conduct of official business and indeed the lingua franca. If the language is to continue to be used, then it is imperative that we all agree on the pattern of correctness in the language so that communication can be effective.</p>",
     "questionRange": [
       6,
       10
@@ -37,11 +43,11 @@ window.UTME_PASSAGES = {
     "id": "cloze-1",
     "title": "Cloze Passage",
     "section": "Section B – Cloze Passage",
-    "instructions": "Choose the option that best completes each blank in Questions 11–15.",
-    "html": "<p>A good student does not depend entirely on memory. Effective learning requires regular (11) _____. Difficult topics should be (12) _____ into smaller parts so that they can be understood. Students should also ask questions whenever an explanation is (13) _____. Before an examination, they should revise their notes and practise answering questions under (14) _____ conditions. This approach helps them develop confidence and improve their (15) _____.</p>",
+    "instructions": "Choose the option that best completes each blank in Questions 11–20.",
+    "html": "<p>The head of the <strong>(11)</strong> ____ is called the queen bee. She is <strong>(12)</strong> ____ than the rest of the bees. Her main task in the colony is to lay eggs. Most of the other bees are the <strong>(13)</strong> ____ bees. These bees collect nectar and <strong>(14)</strong> ____ from flowers. The nectar that is carried by the worker bees is deposited on the hive and then <strong>(15)</strong> ____ into honey. The worker bees also help to look after the young bees. As soon as they are <strong>(16)</strong> ____, the worker bees feed the young bees with pollen and nectar. The third type of bee found in the colony is the <strong>(17)</strong> ____ or male bee. The main task of such a bee is to <strong>(18)</strong> ____ with a new queen. The queen bee has a life span of about three years. During this period, she would have <strong>(19)</strong> ____ more than half a million eggs. When the queen bee is dying, a new queen would be groomed. This new queen will eventually take over the duties of the old queen when the <strong>(20)</strong> ____ dies.</p>",
     "questionRange": [
       11,
-      15
+      20
     ]
   }
 };
@@ -52,15 +58,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "The main idea of the passage is that small businesses",
+    "question_text": "A suitable title for the passage is",
     "options": {
-      "A": "are more profitable than every large company",
-      "B": "contribute to communities but face several challenges",
-      "C": "should operate only in large cities",
-      "D": "do not need proper financial records"
+      "A": "Knowing fatigue",
+      "B": "Fatigue",
+      "C": "Tiredness and fatigue",
+      "D": "Body machine"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-1"
   },
   {
@@ -68,15 +74,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "According to the passage, one benefit of small businesses is that they",
+    "question_text": "According to the passage, the worst stage of fatigue is",
     "options": {
-      "A": "eliminate the need for schools",
-      "B": "provide opportunities to learn practical skills",
-      "C": "guarantee employment for every resident",
-      "D": "prevent changes in customer demand"
+      "A": "feeling of tiredness",
+      "B": "poor muscular coordination",
+      "C": "reduced efficiency",
+      "D": "desire for rest"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-1"
   },
   {
@@ -84,15 +90,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "The word &quot;insignificant&quot; as used in the passage is closest in meaning to",
+    "question_text": "It can be inferred from the passage that",
     "options": {
-      "A": "unimportant",
-      "B": "expensive",
-      "C": "successful",
-      "D": "permanent"
+      "A": "every task can eventually result in fatigue",
+      "B": "only difficult lessons lead to fatigue",
+      "C": "a labourer must work all day before expressing fatigue",
+      "D": "rest is needed only when you experience fatigue"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-1"
   },
   {
@@ -100,15 +106,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "Which of the following is identified as a challenge facing small businesses?",
+    "question_text": "It is advisable that one should rest once",
     "options": {
-      "A": "Too many trained employees",
-      "B": "Limited capital",
-      "C": "Excessive access to electricity",
-      "D": "Absence of customers everywhere"
+      "A": "there is a feeling of tiredness",
+      "B": "there is no longer interest in the task",
+      "C": "there is onset of physiological changes in the body",
+      "D": "the task becomes difficult"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-1"
   },
   {
@@ -116,15 +122,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "The passage suggests that businesses are better prepared for difficult periods when they",
+    "question_text": "The expression \"definite limitation\" used to describe the human body in the passage means that",
     "options": {
-      "A": "avoid keeping records",
-      "B": "treat customers unfairly",
-      "C": "keep accurate records and treat customers fairly",
-      "D": "stop responding to customer needs"
+      "A": "the body cannot be made to work continuously like a machine",
+      "B": "the body should only perform simple tasks",
+      "C": "body parts must be limited",
+      "D": "the body is equal to man-made machines."
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-1"
   },
   {
@@ -132,15 +138,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "The passage mainly discusses",
+    "question_text": "A suitable title for the passage is",
     "options": {
-      "A": "the process through which scientific knowledge develops",
-      "B": "the history of ancient inventions",
-      "C": "the dangers of laboratory equipment",
-      "D": "the importance of memorising scientific terms"
+      "A": "English language",
+      "B": "Trends in Nigerian Education",
+      "C": "Teaching and Learning English",
+      "D": "Importance of English"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-2"
   },
   {
@@ -148,15 +154,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "A controlled experiment is useful because it",
+    "question_text": "Which of the following is not true according to the passage?",
     "options": {
-      "A": "prevents researchers from asking questions",
-      "B": "limits the influence of other factors",
-      "C": "guarantees that every hypothesis is correct",
-      "D": "removes the need to collect evidence"
+      "A": "the competence level in the use of English has fallen greatly",
+      "B": "what used to be in the past could be considered extreme",
+      "C": "the writer is advocating for the use of indigenous language for teaching and learning",
+      "D": "English language is the official language in Nigeria"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-2"
   },
   {
@@ -164,15 +170,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "The word &quot;revised&quot; is closest in meaning to",
+    "question_text": "During the colonial period, according to the passage, an educated Nigerian was one who",
     "options": {
-      "A": "forgotten",
-      "B": "modified",
-      "C": "hidden",
-      "D": "rejected permanently"
+      "A": "has travelled to Oxford",
+      "B": "is English in thought and culture",
+      "C": "looks African in colour",
+      "D": "has the English accent"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-2"
   },
   {
@@ -180,15 +186,15 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "According to the passage, an observation alone",
+    "question_text": "From the passage, it is evident that",
     "options": {
-      "A": "always proves an explanation",
-      "B": "may suggest an idea without proving it",
-      "C": "is never useful in science",
-      "D": "replaces experimentation"
+      "A": "we need to agree on the pattern of correctness in the use of English language",
+      "B": "fluency in English leads to empty thought and ideas",
+      "C": "Nigerians would say they are not English people because they hate the language",
+      "D": "Every undergraduate needs to specialise in English."
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-2"
   },
   {
@@ -196,2270 +202,2275 @@ window.UTME_QUESTIONS = [
     "subject": "Use of English",
     "topic": "Reading Comprehension",
     "question_type": "multiple_choice",
-    "question_text": "The writer considers the revision of scientific conclusions to be",
+    "question_text": "Considering it a serious offence to \"laugh in the vernacular\" as indicated in the passage, can be viewed as",
     "options": {
-      "A": "evidence that science is useless",
-      "B": "a normal part of scientific improvement",
-      "C": "a reason to avoid experiments",
-      "D": "proof that observations are dishonest"
+      "A": "normal",
+      "B": "extreme",
+      "C": "correctness",
+      "D": "proper"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "passage-2"
   },
   {
     "id": 11,
     "subject": "Use of English",
     "topic": "Cloze Passage",
-    "question_type": "cloze",
-    "question_text": "Choose the option that best completes blank (11).",
+    "question_type": "multiple_choice",
+    "question_text": "Choose the best option that best completes gap 11.",
     "options": {
-      "A": "revision",
-      "B": "confusion",
-      "C": "delay",
-      "D": "absence"
+      "A": "house",
+      "B": "colony",
+      "C": "settlement",
+      "D": "abode"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "cloze-1"
   },
   {
     "id": 12,
     "subject": "Use of English",
     "topic": "Cloze Passage",
-    "question_type": "cloze",
-    "question_text": "Choose the option that best completes blank (12).",
+    "question_type": "multiple_choice",
+    "question_text": "Choose the best option that best completes gap 12.",
     "options": {
-      "A": "divided",
-      "B": "hidden",
-      "C": "destroyed",
-      "D": "postponed"
+      "A": "larger",
+      "B": "enormous",
+      "C": "thicker",
+      "D": "older"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "cloze-1"
   },
   {
     "id": 13,
     "subject": "Use of English",
     "topic": "Cloze Passage",
-    "question_type": "cloze",
-    "question_text": "Choose the option that best completes blank (13).",
+    "question_type": "multiple_choice",
+    "question_text": "Choose the best option that best completes gap 13.",
     "options": {
-      "A": "clear",
-      "B": "unclear",
-      "C": "complete",
-      "D": "familiar"
+      "A": "servant",
+      "B": "maid",
+      "C": "workers",
+      "D": "errand"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "cloze-1"
   },
   {
     "id": 14,
     "subject": "Use of English",
     "topic": "Cloze Passage",
-    "question_type": "cloze",
-    "question_text": "Choose the option that best completes blank (14).",
+    "question_type": "multiple_choice",
+    "question_text": "Choose the best option that best completes gap 14.",
     "options": {
-      "A": "examination",
-      "B": "sleeping",
-      "C": "careless",
-      "D": "unrelated"
+      "A": "fruits",
+      "B": "seed",
+      "C": "pollen",
+      "D": "grains"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "cloze-1"
   },
   {
     "id": 15,
     "subject": "Use of English",
     "topic": "Cloze Passage",
-    "question_type": "cloze",
-    "question_text": "Choose the option that best completes blank (15).",
+    "question_type": "multiple_choice",
+    "question_text": "Choose the best option that best completes gap 15.",
     "options": {
-      "A": "performance",
-      "B": "punishment",
-      "C": "hesitation",
-      "D": "absence"
+      "A": "filtered",
+      "B": "converted",
+      "C": "refined",
+      "D": "cooked"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question",
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
     "passage_id": "cloze-1"
   },
   {
     "id": 16,
     "subject": "Use of English",
-    "topic": "Synonyms",
+    "topic": "Cloze Passage",
     "question_type": "multiple_choice",
-    "question_text": "Choose the word nearest in meaning to <strong>diligent</strong>.",
+    "question_text": "Choose the best option that best completes gap 16.",
     "options": {
-      "A": "hardworking",
-      "B": "careless",
-      "C": "impatient",
-      "D": "dishonest"
+      "A": "born",
+      "B": "hatched",
+      "C": "transformed",
+      "D": "raised"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
+    "passage_id": "cloze-1"
   },
   {
     "id": 17,
     "subject": "Use of English",
-    "topic": "Antonyms",
+    "topic": "Cloze Passage",
     "question_type": "multiple_choice",
-    "question_text": "Choose the word opposite in meaning to <strong>scarce</strong>.",
+    "question_text": "Choose the best option that best completes gap 17.",
     "options": {
-      "A": "rare",
-      "B": "abundant",
-      "C": "limited",
-      "D": "insufficient"
+      "A": "alpha",
+      "B": "adult",
+      "C": "drone",
+      "D": "chief"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
+    "passage_id": "cloze-1"
   },
   {
     "id": 18,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Cloze Passage",
     "question_type": "multiple_choice",
-    "question_text": "The committee has _____ its decision after considering the evidence.",
+    "question_text": "Choose the best option that best completes gap 18.",
     "options": {
-      "A": "reverse",
-      "B": "reversed",
-      "C": "reversing",
-      "D": "reverses"
+      "A": "mate",
+      "B": "sleep",
+      "C": "romance",
+      "D": "protect"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
+    "passage_id": "cloze-1"
   },
   {
     "id": 19,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Cloze Passage",
     "question_type": "multiple_choice",
-    "question_text": "Neither the teacher nor the students _____ aware of the change.",
+    "question_text": "Choose the best option that best completes gap 19.",
     "options": {
-      "A": "was",
-      "B": "is",
-      "C": "were",
-      "D": "has"
+      "A": "laid",
+      "B": "born",
+      "C": "delivered",
+      "D": "produced"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
+    "passage_id": "cloze-1"
   },
   {
     "id": 20,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Cloze Passage",
     "question_type": "multiple_choice",
-    "question_text": "If I _____ enough money, I would buy the textbook.",
+    "question_text": "Choose the best option that best completes gap 20.",
     "options": {
-      "A": "have",
-      "B": "had",
-      "C": "has",
-      "D": "having"
+      "A": "former",
+      "B": "latter",
+      "C": "earlier",
+      "D": "bee"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English",
+    "passage_id": "cloze-1"
   },
   {
     "id": 21,
     "subject": "Use of English",
-    "topic": "Idioms",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "The expression &quot;to spill the beans&quot; means to",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> He maintained that Nigerians need a leader with an <u>iron fist</u>.",
     "options": {
-      "A": "waste food",
-      "B": "reveal a secret",
-      "C": "cook carelessly",
-      "D": "make a promise"
+      "A": "fist made of iron",
+      "B": "severe in treatment",
+      "C": "difficult to please",
+      "D": "strong as iron"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 22,
     "subject": "Use of English",
-    "topic": "Spelling",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "Choose the correctly spelt word.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> The emphasis placed on good moral conduct by the society in the past seems to have been <u>relaxed</u>.",
     "options": {
-      "A": "Accomodation",
-      "B": "Accommodation",
-      "C": "Acommodation",
-      "D": "Accommmodation"
+      "A": "avoided",
+      "B": "improved",
+      "C": "weakened",
+      "D": "outdated"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 23,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "The principal, together with the teachers, _____ attending the meeting.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> The matter was considered a <u>private</u> concern of the chairman to handle.",
     "options": {
-      "A": "are",
-      "B": "were",
-      "C": "is",
-      "D": "have"
+      "A": "personal",
+      "B": "known",
+      "C": "public",
+      "D": "open"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 24,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "Choose the option that best completes the sentence: Hardly had the match started _____ it began to rain.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> He was underrated at the <u>preliminary</u> stage of the competition.",
     "options": {
-      "A": "than",
-      "B": "when",
-      "C": "while",
-      "D": "then"
+      "A": "advance",
+      "B": "initial",
+      "C": "selection",
+      "D": "crucial"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 25,
     "subject": "Use of English",
-    "topic": "Antonyms",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "The opposite of <strong>generous</strong> is",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> The office assistant was dismissed for <u>pilfering</u>.",
     "options": {
-      "A": "kind",
-      "B": "selfish",
-      "C": "helpful",
-      "D": "cheerful"
+      "A": "fighting",
+      "B": "incompetence",
+      "C": "stealing",
+      "D": "mismanagement"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 26,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "Choose the correct sentence.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> Almost everyone she had worked with took advantage of her <u>meekness</u>.",
     "options": {
-      "A": "She don't like chemistry.",
-      "B": "She doesn't likes chemistry.",
-      "C": "She doesn't like chemistry.",
-      "D": "She not like chemistry."
+      "A": "gentleness",
+      "B": "weakness",
+      "C": "steadfastness",
+      "D": "generosity"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 27,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "The students were asked to refrain _____ making noise.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> Barely six months after his father's demise, he has nothing left again of his <u>patrimony</u>.",
     "options": {
-      "A": "at",
-      "B": "from",
-      "C": "with",
-      "D": "by"
+      "A": "inheritance",
+      "B": "property",
+      "C": "reputation",
+      "D": "valuables"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 28,
     "subject": "Use of English",
     "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "Choose the word nearest in meaning to <strong>obtain</strong>.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> His grandfather was one of the few <u>patriotic</u> Nigerians who ever lived.",
     "options": {
-      "A": "acquire",
-      "B": "abandon",
-      "C": "refuse",
-      "D": "destroy"
+      "A": "obedient",
+      "B": "lover of Nigeria",
+      "C": "calculative",
+      "D": "careless"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 29,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "The news _____ surprising to everyone.",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> Many people believed that such an action is <u>unbecoming</u> of a leader.",
     "options": {
-      "A": "were",
-      "B": "are",
-      "C": "was",
-      "D": "have"
+      "A": "forthcoming",
+      "B": "not befitting",
+      "C": "unwanted",
+      "D": "not necessary"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 30,
     "subject": "Use of English",
-    "topic": "Grammar",
+    "topic": "Synonyms",
     "question_type": "multiple_choice",
-    "question_text": "Choose the correct question tag: You have completed the assignment, _____?",
+    "question_text": "Choose the most appropriate option nearest in meaning to the word(s) underlined.<br> The governor was <u>incoherent</u> in his speech.",
     "options": {
-      "A": "haven't you",
-      "B": "have you",
-      "C": "don't you",
-      "D": "aren't you"
+      "A": "uncoordinated",
+      "B": "talkative",
+      "C": "confused",
+      "D": "eloquent"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 31,
     "subject": "Use of English",
-    "topic": "Question Tags",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word contains the same vowel sound as the underlined sound in <strong>seat</strong>?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> The lady has devised a means of <u>tackling</u> her current challenges.",
     "options": {
-      "A": "sit",
-      "B": "beat",
-      "C": "set",
-      "D": "sat"
+      "A": "attacking",
+      "B": "avoiding",
+      "C": "handling",
+      "D": "suspending"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 32,
     "subject": "Use of English",
-    "topic": "Oral Forms: Vowels",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word rhymes with <strong>light</strong>?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> One hundred and forty kilometres per hour is a <u>reasonable</u> speed limit.",
     "options": {
-      "A": "late",
-      "B": "lit",
-      "C": "height",
-      "D": "let"
+      "A": "acceptable",
+      "B": "unbelievable",
+      "C": "outrageous",
+      "D": "detestable"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 33,
     "subject": "Use of English",
-    "topic": "Oral Forms: Rhymes",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word has a different initial consonant sound?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> The annual festival attracts <u>dignitaries</u> from both home and abroad.",
     "options": {
-      "A": "phone",
-      "B": "photo",
-      "C": "physics",
-      "D": "van"
+      "A": "spectators",
+      "B": "celebrities",
+      "C": "chieftains",
+      "D": "nonentities"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 34,
     "subject": "Use of English",
-    "topic": "Oral Forms: Consonants",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "The stress in the noun <strong>PREsent</strong> is normally on the",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> The soldiers were <u>remorseful</u> for their inhuman treatment of the civilians.",
     "options": {
-      "A": "first syllable",
-      "B": "second syllable",
-      "C": "third syllable",
-      "D": "final consonant"
+      "A": "boastful",
+      "B": "sad",
+      "C": "successful",
+      "D": "reliable"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 35,
     "subject": "Use of English",
-    "topic": "Oral Forms: Stress",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word contains the /ʃ/ sound as in <strong>ship</strong>?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> Insecurity has <u>escalated</u> since the present government came into power.",
     "options": {
-      "A": "chair",
-      "B": "machine",
-      "C": "measure",
-      "D": "judge"
+      "A": "abated",
+      "B": "increased",
+      "C": "proliferated",
+      "D": "metamorphosed"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 36,
     "subject": "Use of English",
-    "topic": "Oral Forms: Consonants",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word has the same final consonant sound as <strong>laugh</strong>?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> It is <u>embarrassing</u> to accept our mistakes and tender an apology.",
     "options": {
-      "A": "leaf",
-      "B": "leave",
-      "C": "love",
-      "D": "lane"
+      "A": "acceptable",
+      "B": "honourable",
+      "C": "detestable",
+      "D": "pardonable"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 37,
     "subject": "Use of English",
-    "topic": "Oral Forms: Consonants",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which of the following is a diphthong sound?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> The lawmakers are perceived to be the <u>greediest</u> set of politicians.",
     "options": {
-      "A": "/iː/",
-      "B": "/æ/",
-      "C": "/aɪ/",
-      "D": "/ʌ/"
+      "A": "selfless",
+      "B": "unwanted",
+      "C": "popular",
+      "D": "corrupt"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 38,
     "subject": "Use of English",
-    "topic": "Oral Forms: Diphthongs",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word is stressed on the second syllable?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> James found the photocopied material <u>invaluable</u> while preparing for the examination.",
     "options": {
-      "A": "TAble",
-      "B": "DOCtor",
-      "C": "reLAX",
-      "D": "WINdow"
+      "A": "Valuable",
+      "B": "worthwhile",
+      "C": "worthless",
+      "D": "important"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 39,
     "subject": "Use of English",
-    "topic": "Oral Forms: Stress",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which pair differs mainly in the final consonant sound?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> Mr. Akin's health has greatly <u>degenerated</u> in the last week.",
     "options": {
-      "A": "cap / cab",
-      "B": "seat / beat",
-      "C": "late / rate",
-      "D": "pin / tin"
+      "A": "improved",
+      "B": "deteriorated",
+      "C": "expanded",
+      "D": "abated"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 40,
     "subject": "Use of English",
-    "topic": "Oral Forms: Consonants",
+    "topic": "Antonyms",
     "question_type": "multiple_choice",
-    "question_text": "Which word contains a silent letter?",
+    "question_text": "Choose the option nearly opposite in meaning to the word(s) underlined.<br> The incumbent president <u>conceded</u> defeat before the final result was announced.",
     "options": {
-      "A": "doubt",
-      "B": "table",
-      "C": "market",
-      "D": "pencil"
+      "A": "accepted",
+      "B": "rejected",
+      "C": "opposed",
+      "D": "challenged"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Use of English"
   },
   {
     "id": 41,
     "subject": "Chemistry",
-    "topic": "Atomic Structure",
+    "topic": "Alkenes, alkynes & benzene",
     "question_type": "multiple_choice",
-    "question_text": "The smallest particle of an element that can take part in a chemical reaction is an",
+    "question_text": "What is the common name for the following compound (CH₃)₂CHCH₂–Br?",
     "options": {
-      "A": "atom",
-      "B": "cell",
-      "C": "compound",
-      "D": "mixture"
+      "A": "Isobutyl bromide",
+      "B": "Methyl bromide",
+      "C": "Propyl bromide",
+      "D": "Butyl bromide"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 42,
     "subject": "Chemistry",
-    "topic": "Atomic Structure",
+    "topic": "Alkanols",
     "question_type": "multiple_choice",
-    "question_text": "The atomic number of an element is the number of",
+    "question_text": "The enzyme that converts glucose to ethyl alcohol is?",
     "options": {
-      "A": "neutrons",
-      "B": "protons",
-      "C": "nucleons",
-      "D": "electron shells"
+      "A": "Maltase",
+      "B": "Zymase",
+      "C": "Diastase",
+      "D": "Invertase"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 43,
     "subject": "Chemistry",
-    "topic": "Atomic Structure",
+    "topic": "Nuclear chemistry",
     "question_type": "multiple_choice",
-    "question_text": "Isotopes of an element have the same number of",
+    "question_text": "The scientist who stated that matter can be converted into energy is?",
     "options": {
-      "A": "neutrons",
-      "B": "protons",
-      "C": "nucleons",
-      "D": "mass numbers"
+      "A": "Boyle",
+      "B": "Lavoiser",
+      "C": "Avogadro",
+      "D": "Einstein"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 44,
     "subject": "Chemistry",
-    "topic": "Atomic Structure",
+    "topic": "Alkenes, alkynes & benzene",
     "question_type": "multiple_choice",
-    "question_text": "Which particle has a negative charge?",
+    "question_text": "What is the IUPAC name for the following compound? HC≡CCH₃",
     "options": {
-      "A": "Proton",
-      "B": "Neutron",
-      "C": "Electron",
-      "D": "Nucleus"
+      "A": "Acetylene",
+      "B": "Methylacetylene",
+      "C": "Butanol",
+      "D": "Decanoic acid"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 45,
     "subject": "Chemistry",
-    "topic": "Chemical Bonding",
+    "topic": "Formulae, equations & IUPAC names",
     "question_type": "multiple_choice",
-    "question_text": "The bond formed by transfer of electrons is",
+    "question_text": "What is the chemical name for the compound CuCO₃ ?",
     "options": {
-      "A": "covalent",
-      "B": "ionic",
-      "C": "metallic",
-      "D": "hydrogen"
+      "A": "Copper (iii) carbonate",
+      "B": "Copper (ii) carbonate",
+      "C": "Copper (i) carbonate",
+      "D": "Copper"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 46,
     "subject": "Chemistry",
-    "topic": "Chemical Tests",
+    "topic": "Alkanols",
     "question_type": "multiple_choice",
-    "question_text": "Which gas turns limewater milky?",
+    "question_text": "A 'breath test' used by traffic police to check drunken driving uses?",
     "options": {
-      "A": "Oxygen",
-      "B": "Hydrogen",
-      "C": "Carbon dioxide",
-      "D": "Nitrogen"
+      "A": "Turmeric on filter paper",
+      "B": "Silica gel coated with silver nitrate",
+      "C": "Potassium permanganate–sulphuric acid",
+      "D": "Potassium dichromate–sulphuric acid"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 47,
     "subject": "Chemistry",
-    "topic": "Acids, Bases and Salts",
+    "topic": "Separation of mixtures & purity",
     "question_type": "multiple_choice",
-    "question_text": "A solution with pH 3 is",
+    "question_text": "Which one of the following is not a mixture?",
     "options": {
-      "A": "acidic",
-      "B": "neutral",
-      "C": "alkaline",
-      "D": "metallic"
+      "A": "Air",
+      "B": "Mercury",
+      "C": "Milk",
+      "D": "Cement"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 48,
     "subject": "Chemistry",
-    "topic": "Acids, Bases and Salts",
+    "topic": "Chlorine & the halogens",
     "question_type": "multiple_choice",
-    "question_text": "Which of the following is a strong acid?",
+    "question_text": "Which of the following is a non-metal that remains liquid at room temperature?",
     "options": {
-      "A": "Ethanoic acid",
-      "B": "Hydrochloric acid",
-      "C": "Carbonic acid",
-      "D": "Citric acid"
+      "A": "Chlorine",
+      "B": "Phosphorus",
+      "C": "Bromine",
+      "D": "Helium"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 49,
     "subject": "Chemistry",
-    "topic": "States of Matter",
+    "topic": "Chemistry, measurement & laboratory safety",
     "question_type": "multiple_choice",
-    "question_text": "The process by which a liquid changes to vapour at its surface is",
+    "question_text": "Which of the following are chemical changes?\nI. cooking of food\nII. digestion of food\nIII. freezing of water\nIV. water is heated up",
     "options": {
-      "A": "freezing",
-      "B": "evaporation",
-      "C": "condensation",
-      "D": "sublimation"
+      "A": "I and II",
+      "B": "I, II, and III",
+      "C": "III and IV",
+      "D": "all of the above"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 50,
     "subject": "Chemistry",
-    "topic": "Separation Techniques",
+    "topic": "Atoms & atomic structure",
     "question_type": "multiple_choice",
-    "question_text": "Which method is most suitable for separating ethanol from water?",
+    "question_text": "The atomic weight of nitrogen is?",
     "options": {
-      "A": "Filtration",
-      "B": "Fractional distillation",
-      "C": "Magnetic separation",
-      "D": "Decantation"
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 51,
     "subject": "Chemistry",
-    "topic": "Mole Concept",
+    "topic": "Environmental pollution",
     "question_type": "multiple_choice",
-    "question_text": "The relative molecular mass of water, H₂O, is",
+    "question_text": "Which gas causes global warming?",
     "options": {
-      "A": "16",
-      "B": "17",
-      "C": "18",
-      "D": "20"
+      "A": "O₂",
+      "B": "CO₂",
+      "C": "N₂",
+      "D": "He"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 52,
     "subject": "Chemistry",
-    "topic": "Mole Concept",
+    "topic": "Petroleum & natural gas",
     "question_type": "multiple_choice",
-    "question_text": "How many moles are present in 18 g of water? (H₂O = 18 g mol⁻¹)",
+    "question_text": "Oxygen is absent in?",
     "options": {
-      "A": "0.5",
-      "B": "1.0",
-      "C": "2.0",
-      "D": "18"
+      "A": "Kerosene",
+      "B": "Soil",
+      "C": "Glass",
+      "D": "Cement"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 53,
     "subject": "Chemistry",
-    "topic": "Gases",
+    "topic": "Kinetic theory & states of matter",
     "question_type": "multiple_choice",
-    "question_text": "The gas that supports combustion is",
+    "question_text": "A sample of any of the following substances disappears after some time when exposed to air like camphor, naphthalene, or dry ice. This phenomenon is called?",
     "options": {
-      "A": "nitrogen",
-      "B": "oxygen",
-      "C": "carbon dioxide",
-      "D": "chlorine"
+      "A": "Sublimation",
+      "B": "Evaporation",
+      "C": "Diffusion",
+      "D": "Radiation"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 54,
     "subject": "Chemistry",
-    "topic": "Periodic Table",
+    "topic": "Atoms & atomic structure",
     "question_type": "multiple_choice",
-    "question_text": "Which of these is a noble gas?",
+    "question_text": "The maximum electron in N shell is?",
     "options": {
-      "A": "Chlorine",
-      "B": "Sodium",
-      "C": "Neon",
-      "D": "Hydrogen"
+      "A": "2",
+      "B": "8",
+      "C": "18",
+      "D": "32"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 55,
     "subject": "Chemistry",
-    "topic": "Periodic Table",
+    "topic": "Atoms & atomic structure",
     "question_type": "multiple_choice",
-    "question_text": "The periodic table is arranged in order of increasing",
+    "question_text": "Neutrons were discovered by?",
     "options": {
-      "A": "relative density",
-      "B": "atomic number",
-      "C": "melting point",
-      "D": "neutron number"
+      "A": "James Chadwick",
+      "B": "Ernest Rutherford",
+      "C": "J.J Thompson",
+      "D": "John Dalton"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 56,
     "subject": "Chemistry",
-    "topic": "Redox Reactions",
+    "topic": "Compounds of the common metals",
     "question_type": "multiple_choice",
-    "question_text": "The oxidation number of oxygen in most compounds is",
+    "question_text": "Which of the following is a form of calcium carbonate? I. limestone II. marble III. chalk IV. egg-shells",
     "options": {
-      "A": "+2",
-      "B": "+1",
-      "C": "−1",
-      "D": "−2"
+      "A": "I only",
+      "B": "I, II and IV",
+      "C": "I and II only",
+      "D": "I, II, III, and IV"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 57,
     "subject": "Chemistry",
-    "topic": "Redox Reactions",
+    "topic": "Fats, oils, soaps & detergents",
     "question_type": "multiple_choice",
-    "question_text": "Reduction can be defined as",
+    "question_text": "Soaps clean surfaces on the principle based on?",
     "options": {
-      "A": "loss of electrons",
-      "B": "gain of electrons",
-      "C": "gain of oxygen",
-      "D": "loss of hydrogen only"
+      "A": "viscosity",
+      "B": "floatation",
+      "C": "elasticity",
+      "D": "surface tension"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 58,
     "subject": "Chemistry",
-    "topic": "Chemical and Physical Changes",
+    "topic": "Chlorine & the halogens",
     "question_type": "multiple_choice",
-    "question_text": "Which of the following is an example of a chemical change?",
+    "question_text": "The reactivity of fluorine is due to what?",
     "options": {
-      "A": "Melting ice",
-      "B": "Dissolving sugar",
-      "C": "Rusting iron",
-      "D": "Breaking glass"
+      "A": "Its high electronegativity",
+      "B": "Small size of fluorine atom",
+      "C": "Availability of d-orbitals",
+      "D": "Strong F–F bond"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 59,
     "subject": "Chemistry",
-    "topic": "Industrial Chemistry",
+    "topic": "Atoms & atomic structure",
     "question_type": "multiple_choice",
-    "question_text": "The catalyst used in the Haber process is finely divided",
+    "question_text": "The mass number of a nucleus is?",
     "options": {
-      "A": "iron",
-      "B": "copper",
-      "C": "zinc",
-      "D": "silver"
+      "A": "Always less than its atomic number",
+      "B": "The sum of the number of protons and neutrons present in the nucleus",
+      "C": "Always more than the atomic weight",
+      "D": "A fraction"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 60,
     "subject": "Chemistry",
-    "topic": "Industrial Chemistry",
+    "topic": "The mole & reacting masses",
     "question_type": "multiple_choice",
-    "question_text": "The main raw materials for the Haber process are",
+    "question_text": "The mass of one Avogadro number of helium atoms is?",
     "options": {
-      "A": "nitrogen and hydrogen",
-      "B": "oxygen and hydrogen",
-      "C": "nitrogen and oxygen",
-      "D": "carbon dioxide and hydrogen"
+      "A": "1.00 gram",
+      "B": "4.00 gram",
+      "C": "8.00 gram",
+      "D": "6.00 gram"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 61,
     "subject": "Chemistry",
-    "topic": "Organic Chemistry",
+    "topic": "The mole & reacting masses",
     "question_type": "multiple_choice",
-    "question_text": "The general formula of open-chain alkanes is",
+    "question_text": "220g of carbon dioxide contains ----- moles",
     "options": {
-      "A": "CₙH₂ₙ",
-      "B": "CₙH₂ₙ₊₂",
-      "C": "CₙH₂ₙ₋₂",
-      "D": "CₙHₙ"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 62,
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "question_type": "multiple_choice",
-    "question_text": "Which compound is an alkene?",
-    "options": {
-      "A": "C₂H₆",
-      "B": "C₂H₄",
-      "C": "CH₄",
-      "D": "C₃H₈"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 63,
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "question_type": "multiple_choice",
-    "question_text": "The functional group of alcohols is",
-    "options": {
-      "A": "–COOH",
-      "B": "–OH",
-      "C": "–CHO",
-      "D": "–COO–"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 64,
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "question_type": "multiple_choice",
-    "question_text": "Which compound is an aromatic hydrocarbon?",
-    "options": {
-      "A": "Ethane",
-      "B": "Ethene",
-      "C": "Benzene",
-      "D": "Ethyne"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 65,
-    "subject": "Chemistry",
-    "topic": "Acids and Metals",
-    "question_type": "multiple_choice",
-    "question_text": "The gas produced when an acid reacts with a reactive metal is usually",
-    "options": {
-      "A": "oxygen",
-      "B": "hydrogen",
-      "C": "nitrogen",
-      "D": "chlorine"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 66,
-    "subject": "Chemistry",
-    "topic": "Water and Hardness",
-    "question_type": "multiple_choice",
-    "question_text": "Temporary hardness of water is mainly caused by dissolved",
-    "options": {
-      "A": "calcium and magnesium hydrogencarbonates",
-      "B": "sodium chloride only",
-      "C": "potassium nitrate",
-      "D": "silver chloride"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 67,
-    "subject": "Chemistry",
-    "topic": "Gas Preparation",
-    "question_type": "multiple_choice",
-    "question_text": "Which substance is commonly used to dry ammonia gas?",
-    "options": {
-      "A": "Concentrated sulphuric acid",
-      "B": "Quicklime",
-      "C": "Water",
-      "D": "Aqueous sodium hydroxide"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 68,
-    "subject": "Chemistry",
-    "topic": "Electrochemistry",
-    "question_type": "multiple_choice",
-    "question_text": "The electrode at which oxidation occurs is the",
-    "options": {
-      "A": "cathode",
-      "B": "anode",
-      "C": "electrolyte",
-      "D": "salt bridge"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 69,
-    "subject": "Chemistry",
-    "topic": "Electrochemistry",
-    "question_type": "multiple_choice",
-    "question_text": "During electrolysis of molten sodium chloride, sodium is produced at the",
-    "options": {
-      "A": "anode",
-      "B": "cathode",
-      "C": "salt bridge",
-      "D": "electrolyte surface only"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 70,
-    "subject": "Chemistry",
-    "topic": "Metals and Non-metals",
-    "question_type": "multiple_choice",
-    "question_text": "Which of the following is a non-metal?",
-    "options": {
-      "A": "Copper",
-      "B": "Aluminium",
-      "C": "Sulphur",
-      "D": "Calcium"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 71,
-    "subject": "Chemistry",
-    "topic": "Reaction Kinetics",
-    "question_type": "multiple_choice",
-    "question_text": "The rate of a chemical reaction generally increases when temperature increases because",
-    "options": {
-      "A": "particles stop moving",
-      "B": "more particles have energy equal to or above activation energy",
-      "C": "the reactants disappear before colliding",
-      "D": "the activation energy always becomes zero"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 72,
-    "subject": "Chemistry",
-    "topic": "Mixtures and Pure Substances",
-    "question_type": "multiple_choice",
-    "question_text": "Which of the following is a mixture?",
-    "options": {
-      "A": "Pure water",
-      "B": "Sodium chloride",
-      "C": "Air",
-      "D": "Carbon dioxide"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 73,
-    "subject": "Chemistry",
-    "topic": "Formulae and Stoichiometry",
-    "question_type": "multiple_choice",
-    "question_text": "The empirical formula of a compound represents the",
-    "options": {
-      "A": "actual number of atoms in a molecule",
-      "B": "simplest whole-number ratio of atoms",
-      "C": "total mass of the compound",
-      "D": "number of molecules in a sample"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 74,
-    "subject": "Chemistry",
-    "topic": "Oxides",
-    "question_type": "multiple_choice",
-    "question_text": "Which oxide is amphoteric?",
-    "options": {
-      "A": "Sodium oxide",
-      "B": "Aluminium oxide",
-      "C": "Carbon dioxide",
-      "D": "Sulphur dioxide"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 75,
-    "subject": "Chemistry",
-    "topic": "Metals and Extraction",
-    "question_type": "multiple_choice",
-    "question_text": "The major ore of aluminium is",
-    "options": {
-      "A": "haematite",
-      "B": "bauxite",
-      "C": "galena",
-      "D": "cassiterite"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 76,
-    "subject": "Chemistry",
-    "topic": "Petroleum and Fractional Distillation",
-    "question_type": "multiple_choice",
-    "question_text": "Which process is used to obtain petroleum fractions?",
-    "options": {
-      "A": "Simple filtration",
-      "B": "Fractional distillation",
-      "C": "Crystallisation",
-      "D": "Electrolysis"
-    },
-    "marks": 1,
-    "source_label": "Original UTME-style practice question"
-  },
-  {
-    "id": 77,
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "question_type": "multiple_choice",
-    "question_text": "The number of carbon atoms in one molecule of propane is",
-    "options": {
-      "A": "1",
-      "B": "2",
+      "A": "5",
+      "B": "6",
       "C": "3",
       "D": "4"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 62,
+    "subject": "Chemistry",
+    "topic": "Carbohydrates & proteins",
+    "question_type": "multiple_choice",
+    "question_text": "The inherited traits of an organism are controlled by?",
+    "options": {
+      "A": "RNA molecules",
+      "B": "Nucleotides",
+      "C": "DNA molecules",
+      "D": "Enzymes"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 63,
+    "subject": "Chemistry",
+    "topic": "Air, oxygen & the noble gases",
+    "question_type": "multiple_choice",
+    "question_text": "The most abundant rare gas in the atmosphere is?",
+    "options": {
+      "A": "He",
+      "B": "Ne",
+      "C": "Ar",
+      "D": "Xe"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 64,
+    "subject": "Chemistry",
+    "topic": "Energy changes",
+    "question_type": "multiple_choice",
+    "question_text": "The heat required to raise the temperature of the body by 1k is called?",
+    "options": {
+      "A": "Specific heat",
+      "B": "Thermal capacity",
+      "C": "Water equivalent",
+      "D": "None of the above"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 65,
+    "subject": "Chemistry",
+    "topic": "Atoms & atomic structure",
+    "question_type": "multiple_choice",
+    "question_text": "The nucleus of a hydrogen atom consists of a?",
+    "options": {
+      "A": "1 proton only",
+      "B": "1 proton, 2 neutron",
+      "C": "1 neutron only",
+      "D": "1 electron only"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 66,
+    "subject": "Chemistry",
+    "topic": "Metals: properties, reactivity & extraction",
+    "question_type": "multiple_choice",
+    "question_text": "The metal used to recover copper from a solution of copper sulphate is?",
+    "options": {
+      "A": "Na",
+      "B": "Ag",
+      "C": "Hg",
+      "D": "Fe"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 67,
+    "subject": "Chemistry",
+    "topic": "Atoms & atomic structure",
+    "question_type": "multiple_choice",
+    "question_text": "The nucleus of an atom consists of?",
+    "options": {
+      "A": "Electrons and neutrons",
+      "B": "Electrons and protons",
+      "C": "Protons and neutrons",
+      "D": "None of the above"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 68,
+    "subject": "Chemistry",
+    "topic": "Solutions, concentration & titration calculations",
+    "question_type": "multiple_choice",
+    "question_text": "A solution contains 20g of solute in 180g of solvent. If the solvent is water, what is the concentration of the solution in terms of mass by mass percentage?",
+    "options": {
+      "A": "11.%",
+      "B": "22.2%",
+      "C": "10%",
+      "D": "20%"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 69,
+    "subject": "Chemistry",
+    "topic": "Metals: properties, reactivity & extraction",
+    "question_type": "multiple_choice",
+    "question_text": "The only metal that is anti-bacterial is?",
+    "options": {
+      "A": "Iron",
+      "B": "Sodium",
+      "C": "Aluminium",
+      "D": "Copper"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 70,
+    "subject": "Chemistry",
+    "topic": "The periodic table & periodicity",
+    "question_type": "multiple_choice",
+    "question_text": "An element having the atomic number 17 will resemble which of the following elements having an atomic number as given below?",
+    "options": {
+      "A": "33",
+      "B": "35",
+      "C": "18",
+      "D": "19"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 71,
+    "subject": "Chemistry",
+    "topic": "Oxidation & reduction",
+    "question_type": "multiple_choice",
+    "question_text": "A chemical process in which there is a gain of electrons is known as___?",
+    "options": {
+      "A": "Sublimation",
+      "B": "Reduction",
+      "C": "Oxidation",
+      "D": "Distillation"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 72,
+    "subject": "Chemistry",
+    "topic": "Oxidation & reduction",
+    "question_type": "multiple_choice",
+    "question_text": "The reactions involving simultaneous oxidation and reduction?",
+    "options": {
+      "A": "Automatic reactions",
+      "B": "Alternate reactions",
+      "C": "Reduction agency",
+      "D": "Redox reactions"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 73,
+    "subject": "Chemistry",
+    "topic": "Formulae, equations & IUPAC names",
+    "question_type": "multiple_choice",
+    "question_text": "A binary compound of oxygen with another element is referred to as?",
+    "options": {
+      "A": "Oxide",
+      "B": "Element",
+      "C": "Carbon",
+      "D": "Nitrogen"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 74,
+    "subject": "Chemistry",
+    "topic": "Metals: properties, reactivity & extraction",
+    "question_type": "multiple_choice",
+    "question_text": "The process or act of extracting a metal from its ore and refining it is called?",
+    "options": {
+      "A": "Extraction",
+      "B": "Metal mining",
+      "C": "Metallurgy",
+      "D": "Prospecting"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 75,
+    "subject": "Chemistry",
+    "topic": "Organic chemistry basics",
+    "question_type": "multiple_choice",
+    "question_text": "The compounds made up of only carbon and hydrogen are called?",
+    "options": {
+      "A": "Carbon compounds",
+      "B": "Hydrocarbons",
+      "C": "Atoms",
+      "D": "Carbon hydrolysis"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 76,
+    "subject": "Chemistry",
+    "topic": "Carbohydrates & proteins",
+    "question_type": "multiple_choice",
+    "question_text": "Which of the following is not a physical property of monosaccharides?",
+    "options": {
+      "A": "Monosaccharides get charred when heated",
+      "B": "Monosaccharides are water-soluble, sweet substances",
+      "C": "They are highly vital to the exploration of metals",
+      "D": "They can be reduced to sugar alcohols"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
+  },
+  {
+    "id": 77,
+    "subject": "Chemistry",
+    "topic": "Environmental pollution",
+    "question_type": "multiple_choice",
+    "question_text": "In the troposphere, the two types of pollutants are?",
+    "options": {
+      "A": "Gaseous and particulate pollutants",
+      "B": "Carbon and metallic pollutants",
+      "C": "Natural and man-made pollutants",
+      "D": "Sulphuric and nitrogenous pollutants"
+    },
+    "marks": 1,
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 78,
     "subject": "Chemistry",
-    "topic": "Organic Chemistry",
+    "topic": "The periodic table & periodicity",
     "question_type": "multiple_choice",
-    "question_text": "Which of these is a product of complete combustion of a hydrocarbon?",
+    "question_text": "The molar enthalpy change accompanying the removal of an electron from a gas phase atom or ion in its ground state is called?",
     "options": {
-      "A": "Carbon dioxide and water",
-      "B": "Carbon and hydrogen",
-      "C": "Nitrogen and water",
-      "D": "Carbon monoxide only"
+      "A": "Electron gain enthalpy",
+      "B": "Ionization enthalpy",
+      "C": "Enthalpy change",
+      "D": "Enthalpic gas removal"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 79,
     "subject": "Chemistry",
-    "topic": "Metals and Extraction",
+    "topic": "The periodic table & periodicity",
     "question_type": "multiple_choice",
-    "question_text": "The principal ore of iron is",
+    "question_text": "The fourteen elements (atomic numbers 90-103) after actinium are called?",
     "options": {
-      "A": "bauxite",
-      "B": "haematite",
-      "C": "limestone",
-      "D": "zinc blende"
+      "A": "Actinoids",
+      "B": "Nucleotides",
+      "C": "Pre-actinum elements",
+      "D": "Atomic elements"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 80,
     "subject": "Chemistry",
-    "topic": "Acids, Bases and Salts",
+    "topic": "Salts",
     "question_type": "multiple_choice",
-    "question_text": "A salt formed from a strong acid and a strong base is generally",
+    "question_text": "The process by which salt and water reacted in a limited way to form an acid or a base is?",
     "options": {
-      "A": "acidic in water",
-      "B": "alkaline in water",
-      "C": "neutral in water",
-      "D": "always insoluble"
+      "A": "Neutral process",
+      "B": "Basic acidic process",
+      "C": "Hydrolysis",
+      "D": "Sublimation"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Chemistry"
   },
   {
     "id": 81,
     "subject": "Physics",
-    "topic": "Units and Measurement",
+    "topic": "Motion in a straight line",
     "question_type": "multiple_choice",
-    "question_text": "The SI unit of force is the",
+    "question_text": "The slope of the straight line displacement-time graph indicates?",
     "options": {
-      "A": "joule",
-      "B": "newton",
-      "C": "watt",
-      "D": "pascal"
+      "A": "distance traveled",
+      "B": "uniform velocity",
+      "C": "uniform acceleration",
+      "D": "uniform speed"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 82,
     "subject": "Physics",
-    "topic": "Electricity and Measurement",
+    "topic": "Pressure",
     "question_type": "multiple_choice",
-    "question_text": "Which instrument is used to measure electric current?",
+    "question_text": "A man will exert the greatest pressure when he?",
     "options": {
-      "A": "Voltmeter",
-      "B": "Ammeter",
-      "C": "Barometer",
-      "D": "Thermometer"
+      "A": "lies flat on his back",
+      "B": "lies on his belly",
+      "C": "stands on both feet",
+      "D": "stands on the toes of one foot"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 83,
     "subject": "Physics",
-    "topic": "Units and Measurement",
+    "topic": "Measurement, units & dimensions",
     "question_type": "multiple_choice",
-    "question_text": "The SI unit of power is",
+    "question_text": "Which of the following physical quantities units are derived?\nI. Area\n\nII. Thrust\n\nIII. Pressure\n\nIV. Mass",
     "options": {
-      "A": "joule",
-      "B": "watt",
-      "C": "newton",
-      "D": "coulomb"
+      "A": "I, II, III and IV",
+      "B": "I, II, and III only",
+      "C": "I, II, and IV only",
+      "D": "I and IV only"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 84,
     "subject": "Physics",
-    "topic": "Motion",
+    "topic": "Newton's laws & momentum",
     "question_type": "multiple_choice",
-    "question_text": "A body travels 100 m in 20 s. Its average speed is",
+    "question_text": "A ball of mass 0.5kg moving at 10ms ⁻¹ collides with another ball of equal mass at rest. If the two balls move off together after the impact, calculate their common velocity.",
     "options": {
-      "A": "2 m s⁻¹",
-      "B": "5 m s⁻¹",
-      "C": "20 m s⁻¹",
-      "D": "80 m s⁻¹"
+      "A": "0.2ms ⁻¹",
+      "B": "0.5ms ⁻¹",
+      "C": "5.0ms ⁻¹",
+      "D": "5.5ms ⁻¹"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 85,
     "subject": "Physics",
-    "topic": "Motion",
+    "topic": "Simple harmonic motion",
     "question_type": "multiple_choice",
-    "question_text": "The acceleration of a body is the rate of change of",
+    "question_text": "The motion of a body is simple harmonic if the?",
     "options": {
-      "A": "distance",
-      "B": "velocity",
-      "C": "mass",
-      "D": "force"
+      "A": "acceleration is always directed towards a fixed point",
+      "B": "path of motion is a straight line",
+      "C": "acceleration is proportional to the square of the distance from a fixed point",
+      "D": "acceleration is constant and directed towards a fixed point"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 86,
     "subject": "Physics",
-    "topic": "Vectors and Scalars",
+    "topic": "Structure of matter & kinetic theory",
     "question_type": "multiple_choice",
-    "question_text": "The quantity that has both magnitude and direction is",
+    "question_text": "Which of the following is not correct about the molecules of a substance in a gaseous state? They",
     "options": {
-      "A": "scalar",
-      "B": "vector",
-      "C": "density",
-      "D": "temperature"
+      "A": "are in a constant state of motion",
+      "B": "have different speeds",
+      "C": "have a temperature which is measured by the average kinetic energy",
+      "D": "The collision between the gases is perfectly inelastic"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 87,
     "subject": "Physics",
-    "topic": "Forces and Equilibrium",
+    "topic": "Gas laws",
     "question_type": "multiple_choice",
-    "question_text": "The principle of moments states that for equilibrium,",
+    "question_text": "A given mass of gas has a pressure of 80 Nm ⁻² at a temperature of 47 C. If the temperature is reduced to 27 C with volume remaining constant, the new pressure is?",
     "options": {
-      "A": "total mass is zero",
-      "B": "clockwise moments equal anticlockwise moments",
-      "C": "speed equals acceleration",
-      "D": "force is always zero"
+      "A": "46.0 Nm ⁻²",
+      "B": "75.0 Nm ⁻²",
+      "C": "80.0 Nm ⁻²",
+      "D": "85.3 Nm ⁻²"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 88,
     "subject": "Physics",
-    "topic": "Pressure",
+    "topic": "Heat capacity & latent heat",
     "question_type": "multiple_choice",
-    "question_text": "The pressure exerted by a liquid increases with",
+    "question_text": "0.5kg of water at 10ºC is completely converted to ice at 0ºC by extracting (88000) of heat from it. If the specific heat capacity of water is 4200jkg¹ Cº. Calculate the specific latent heat of fusion of ice.",
     "options": {
-      "A": "decreasing depth",
-      "B": "increasing depth",
-      "C": "decreasing density only",
-      "D": "decreasing gravitational field strength"
+      "A": "9.0kjkg ⁻¹",
+      "B": "84.0kjkg ⁻¹",
+      "C": "134.0kjkg ⁻¹",
+      "D": "168.0kjkg ⁻¹"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 89,
     "subject": "Physics",
-    "topic": "Density",
+    "topic": "Evaporation, vapours & humidity",
     "question_type": "multiple_choice",
-    "question_text": "The SI unit of density is",
+    "question_text": "Which of the following instruments may be used to measure relative humidity?",
     "options": {
-      "A": "kg m⁻³",
-      "B": "kg m⁻²",
-      "C": "N m⁻¹",
-      "D": "J s⁻¹"
+      "A": "Hydrometer",
+      "B": "Manometer",
+      "C": "Hygrometer",
+      "D": "Hypsometer"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 90,
     "subject": "Physics",
-    "topic": "Heat Transfer",
+    "topic": "Waves & sound",
     "question_type": "multiple_choice",
-    "question_text": "Heat transfer through a vacuum occurs mainly by",
+    "question_text": "A source of sound produces waves in air of wavelength 1.65m. If the speed of sound in air is 330ms ⁻¹ , the period of vibration in air is?",
     "options": {
-      "A": "conduction",
-      "B": "convection",
-      "C": "radiation",
-      "D": "evaporation"
+      "A": "200 s",
+      "B": "0.005 s",
+      "C": "0.5 s",
+      "D": "0.02 s"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 91,
     "subject": "Physics",
-    "topic": "Thermal Physics",
+    "topic": "Sound",
     "question_type": "multiple_choice",
-    "question_text": "The boiling point of a pure liquid at a fixed pressure is",
+    "question_text": "A boy standing some distance from the foot of a tall cliff claps his hands and hears an echo 0.5s later. If the speed of sound is 340ms ⁻¹ , how far is he from the cliff?",
     "options": {
-      "A": "always changing",
-      "B": "constant",
-      "C": "zero",
-      "D": "lower than its freezing point"
+      "A": "680m",
+      "B": "170m",
+      "C": "34m",
+      "D": "85m"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 92,
     "subject": "Physics",
-    "topic": "Pressure and Measurement",
+    "topic": "Scalars & vectors",
     "question_type": "multiple_choice",
-    "question_text": "The instrument used to measure atmospheric pressure is",
+    "question_text": "Which of the following is not a vector quantity?",
     "options": {
-      "A": "hydrometer",
-      "B": "barometer",
-      "C": "ammeter",
-      "D": "calorimeter"
+      "A": "momentum",
+      "B": "force",
+      "C": "temperature",
+      "D": "displacement"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 93,
     "subject": "Physics",
-    "topic": "Waves and Sound",
+    "topic": "Heat capacity & latent heat",
     "question_type": "multiple_choice",
-    "question_text": "Sound waves cannot travel through",
+    "question_text": "Calculate the heat energy required to vaporize 50 g of water initially at 80 °C if the specific heat capacity of water is 4.23 J g⁻¹ K⁻¹. (Specific latent heat of vaporization of water is 2260 J g⁻¹.)",
     "options": {
-      "A": "air",
-      "B": "water",
-      "C": "steel",
-      "D": "vacuum"
+      "A": "530000 J",
+      "B": "23200 J",
+      "C": "17200 J",
+      "D": "130000 J"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 94,
     "subject": "Physics",
-    "topic": "Waves and Sound",
+    "topic": "Alternating current circuits",
     "question_type": "multiple_choice",
-    "question_text": "The pitch of a sound depends mainly on its",
+    "question_text": "In a series R-L-C circuit at resonance, the voltages across the resistor and the inductors are 30V and 40V respectively. What is the voltage across the capacitor?",
     "options": {
-      "A": "frequency",
-      "B": "amplitude",
-      "C": "speed",
-      "D": "loudness"
+      "A": "30V",
+      "B": "40V",
+      "C": "50V",
+      "D": "70V"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 95,
     "subject": "Physics",
-    "topic": "Light",
+    "topic": "Atomic structure & energy levels",
     "question_type": "multiple_choice",
-    "question_text": "The image formed by a plane mirror is",
+    "question_text": "If the frequency of an emitted x-ray is 1.6 × 10¹⁶ Hz, the accelerating potential is? [e = 1.6 × 10⁻¹⁹ C, h = 6.63 × 10⁻³⁴ J s]",
     "options": {
-      "A": "real and inverted",
-      "B": "virtual and upright",
-      "C": "real and enlarged",
-      "D": "virtual and inverted"
+      "A": "6630.0V",
+      "B": "663.0V",
+      "C": "66.3V",
+      "D": "6.6V"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 96,
     "subject": "Physics",
-    "topic": "Light",
+    "topic": "Radioactivity & nuclear energy",
     "question_type": "multiple_choice",
-    "question_text": "The bending of light as it passes from one medium to another is",
+    "question_text": "If the fraction of the atoms of radioactive material left after 120 years is 1/64, what is the half-life of the material?",
     "options": {
-      "A": "reflection",
-      "B": "refraction",
-      "C": "diffraction",
-      "D": "interference"
+      "A": "24 years",
+      "B": "20 years",
+      "C": "10 years",
+      "D": "2 years"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 97,
     "subject": "Physics",
-    "topic": "Light",
+    "topic": "Radioactivity & nuclear energy",
     "question_type": "multiple_choice",
-    "question_text": "The lens used to correct short-sightedness is",
+    "question_text": "A certain radioactive source emits radiation that was found to be deflected by both magnetic and electric fields. The radiation is?",
     "options": {
-      "A": "convex",
-      "B": "concave",
-      "C": "cylindrical only",
-      "D": "plane glass"
+      "A": "beta rays",
+      "B": "gamma rays",
+      "C": "x-rays",
+      "D": "ultra-violet rays"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 98,
     "subject": "Physics",
-    "topic": "Electricity",
+    "topic": "Measurement, units & dimensions",
     "question_type": "multiple_choice",
-    "question_text": "The unit of electrical resistance is",
+    "question_text": "The inner diameter of a test tube can be measured accurately using a?",
     "options": {
-      "A": "ampere",
-      "B": "volt",
-      "C": "ohm",
-      "D": "coulomb"
+      "A": "micrometer screw gauge",
+      "B": "pair of dividers",
+      "C": "meter rule",
+      "D": "pair of vernier calipers"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 99,
     "subject": "Physics",
-    "topic": "Electricity",
+    "topic": "Newton's laws & momentum",
     "question_type": "multiple_choice",
-    "question_text": "Ohm's law is expressed as",
+    "question_text": "Two bodies have masses in the ratio 3:1. They experience forces which impart to them acceleration in the ratio 2:9 respectively. Find the ratio of the forces the masses experienced.",
     "options": {
-      "A": "V = IR",
-      "B": "P = F/A",
-      "C": "W = mg",
-      "D": "Q = mc"
+      "A": "1:4",
+      "B": "2:1",
+      "C": "2:3",
+      "D": "2:5"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 100,
     "subject": "Physics",
-    "topic": "Electricity",
+    "topic": "Circular motion",
     "question_type": "multiple_choice",
-    "question_text": "Two resistors of 2 Ω and 3 Ω connected in series have a total resistance of",
+    "question_text": "A particle of mass 10⁻² kg is fixed to the tip of a fan blade which rotates with angular velocity of 100 rad s⁻¹. If the radius of the blade is 0.2 m, the centripetal force is?",
     "options": {
-      "A": "1 Ω",
-      "B": "2.5 Ω",
-      "C": "5 Ω",
-      "D": "6 Ω"
+      "A": "2N",
+      "B": "20N",
+      "C": "200N",
+      "D": "400N"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 101,
     "subject": "Physics",
-    "topic": "Electricity",
+    "topic": "Newton's laws & momentum",
     "question_type": "multiple_choice",
-    "question_text": "In a parallel circuit, the potential difference across each branch is",
+    "question_text": "A lead bullet of mass 0.05kg is fired with a velocity of 200ms ⁻¹ into a block of mass 0.95kg. Given that the lead block can move freely, the final kinetic energy after impact is?",
     "options": {
-      "A": "different in every case",
-      "B": "the same",
-      "C": "always zero",
-      "D": "equal to total resistance"
+      "A": "50J",
+      "B": "100J",
+      "C": "150J",
+      "D": "200J"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 102,
     "subject": "Physics",
-    "topic": "Electricity",
+    "topic": "Work, energy & power",
     "question_type": "multiple_choice",
-    "question_text": "The direction of conventional current in an external circuit is from",
+    "question_text": "A ball of mass 0.1kg is thrown vertically upwards with a speed of 10ms ⁻¹ from the top of a tower 10m high. Neglecting air resistance, its total energy just before hitting the ground is? (Take g = 10ms ⁻² )",
     "options": {
-      "A": "negative to positive terminal",
-      "B": "positive to negative terminal",
-      "C": "north to south only",
-      "D": "earth to sky"
+      "A": "5J",
+      "B": "10J",
+      "C": "15J",
+      "D": "20J"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 103,
     "subject": "Physics",
-    "topic": "Energy",
+    "topic": "Work, energy & power",
     "question_type": "multiple_choice",
-    "question_text": "The energy possessed by a moving body is",
+    "question_text": "A car of mass 800kg attains a speed of 25m/s in 20secs. The power developed in the engine is?",
     "options": {
-      "A": "chemical energy",
-      "B": "kinetic energy",
-      "C": "potential energy",
-      "D": "nuclear energy"
+      "A": "1.25 x 10⁴ W",
+      "B": "2.50x 10⁴ W",
+      "C": "1.25 x 10⁶ W",
+      "D": "2.50 x 10⁶ W"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 104,
     "subject": "Physics",
-    "topic": "Energy",
+    "topic": "Friction",
     "question_type": "multiple_choice",
-    "question_text": "A body of mass 2 kg moves at 3 m s⁻¹. Its kinetic energy is",
+    "question_text": "When the brakes in a car are applied, the frictional force on the tyres is?",
     "options": {
-      "A": "3 J",
-      "B": "6 J",
-      "C": "9 J",
-      "D": "18 J"
+      "A": "a disadvantage because it is in the direction of the motion of the car",
+      "B": "a disadvantage because it is in the opposite direction of the motion of the car",
+      "C": "an advantage because it is in the direction of the motion of the car",
+      "D": "an advantage because it is in the opposite direction of the motion of the car"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 105,
     "subject": "Physics",
-    "topic": "Work and Energy",
+    "topic": "Elasticity",
     "question_type": "multiple_choice",
-    "question_text": "The work done by a constant force is",
+    "question_text": "If the stress on a wire is 10⁷ N m⁻² and the wire is stretched from its original length of 10.00 m to 10.05 m, the Young's modulus of the wire is?",
     "options": {
-      "A": "force × displacement in the direction of the force",
-      "B": "mass × time",
-      "C": "pressure × temperature",
-      "D": "current × resistance"
+      "A": "5.0 × 10⁻⁴ N m⁻²",
+      "B": "5.0 × 10⁻⁵ N m⁻²",
+      "C": "2.0 × 10⁻⁸ N m⁻²",
+      "D": "2.0 × 10⁹ N m⁻²"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 106,
     "subject": "Physics",
-    "topic": "Work and Energy",
+    "topic": "Density, upthrust & flotation",
     "question_type": "multiple_choice",
-    "question_text": "The gravitational potential energy of a body near Earth's surface is",
+    "question_text": "A solid weighs 10.00N in air, 6N when forcefully immersed in water, and 7.0N when fully immersed in a liquid, X. Calculate the relative density of the liquid X.",
     "options": {
-      "A": "½mv²",
-      "B": "mgh",
-      "C": "IR",
-      "D": "F/A"
+      "A": "5/3",
+      "B": "4/3",
+      "C": "3/4",
+      "D": "7/10"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 107,
     "subject": "Physics",
-    "topic": "Waves",
+    "topic": "Structure of matter & kinetic theory",
     "question_type": "multiple_choice",
-    "question_text": "The frequency of a wave is 5 Hz. Its period is",
+    "question_text": "When the temperature of a liquid increases, its surface tension",
     "options": {
-      "A": "0.2 s",
-      "B": "2 s",
-      "C": "5 s",
-      "D": "10 s"
+      "A": "decreases",
+      "B": "increases",
+      "C": "remains constant",
+      "D": "increases then decreases"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 108,
     "subject": "Physics",
-    "topic": "Waves",
+    "topic": "Gas laws",
     "question_type": "multiple_choice",
-    "question_text": "The distance between two successive crests is the",
+    "question_text": "A gas at a volume of V₀ in a container at pressure p₀ is compressed to one-fifth of its volume. What will be its pressure if the magnitude of its original temperature T is constant?",
     "options": {
-      "A": "amplitude",
-      "B": "wavelength",
-      "C": "frequency",
-      "D": "period"
+      "A": "p₀/5",
+      "B": "4p₀/5",
+      "C": "p₀",
+      "D": "5p₀"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 109,
     "subject": "Physics",
-    "topic": "Electromagnetic Induction",
+    "topic": "Heat capacity & latent heat",
     "question_type": "multiple_choice",
-    "question_text": "A transformer works on the principle of",
+    "question_text": "A piece of substance of specific heat capacity 450Jkg ⁻¹ k¹ falls through a vertical distance of 20m from rest. Calculate the rise in temperature of the substance on hitting the ground when all its energies are converted into heat. [g = 10ms ⁻² ]",
     "options": {
-      "A": "electrolysis",
-      "B": "electromagnetic induction",
-      "C": "thermal expansion",
-      "D": "photoelectric emission"
+      "A": "2/9 °C",
+      "B": "4/9 °C",
+      "C": "9/2 °C",
+      "D": "9/4 °C"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 110,
     "subject": "Physics",
-    "topic": "Electromagnetic Induction",
+    "topic": "Evaporation, vapours & humidity",
     "question_type": "multiple_choice",
-    "question_text": "A step-up transformer",
+    "question_text": "I. A liquid boils when its saturated vapour pressure is equal to the external pressure.<br> II. Dissolved substances in pure water lead to an increase in the boiling point.<br> III. When the external pressure is increased, the boiling point increases.<br> IV. Dissolved substances in pure water decrease the boiling point.<br> Which of the above combinations are peculiarities of the boiling point of a liquid?",
     "options": {
-      "A": "increases voltage",
-      "B": "decreases voltage",
-      "C": "converts AC to DC",
-      "D": "produces electric charge from nothing"
+      "A": "I, II and III only",
+      "B": "I, II, III, and IV",
+      "C": "I, II, and IV",
+      "D": "II, III, and IV"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 111,
     "subject": "Physics",
-    "topic": "Electrostatics",
+    "topic": "Heat transfer",
     "question_type": "multiple_choice",
-    "question_text": "The charge on an electron is",
+    "question_text": "The temperature gradient across a copper rod of thickness 0.02 m, maintained at two temperature junctions of 20 °C and 80 °C respectively, is?",
     "options": {
-      "A": "positive",
-      "B": "negative",
-      "C": "neutral",
-      "D": "variable in ordinary electrostatics"
+      "A": "3.0 × 10² K m⁻¹",
+      "B": "3.0 × 10³ K m⁻¹",
+      "C": "5.0 × 10³ K m⁻¹",
+      "D": "3.0 × 10⁴ K m⁻¹"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 112,
     "subject": "Physics",
-    "topic": "Magnetism",
+    "topic": "Heat capacity & latent heat",
     "question_type": "multiple_choice",
-    "question_text": "The magnetic field around a straight current-carrying wire consists of",
+    "question_text": "Calculate the mass of ice that would melt when 2kg of copper is quickly transferred from boiling water to a block of ice without heat loss (specific heat capacity of copper = 400Jkg¹ k ⁻¹ , latent heat of fusion of ice = 3.3 x 10⁵ Jkg ⁻¹ )",
     "options": {
-      "A": "parallel lines",
-      "B": "concentric circles",
-      "C": "straight radial lines",
-      "D": "no field"
+      "A": "8/33 kg",
+      "B": "3.3/80 kg",
+      "C": "80/33 kg",
+      "D": "3.3/8 kg"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 113,
     "subject": "Physics",
-    "topic": "Electric Cells",
+    "topic": "Waves",
     "question_type": "multiple_choice",
-    "question_text": "The device that converts chemical energy directly into electrical energy is a",
+    "question_text": "The equation of a wave traveling along the positive x-direction is given by; y = 0.25 x 10 ⁻³ sin (500t - 0.025x). Determine the angular velocity of the wave motion.",
     "options": {
-      "A": "electric motor",
-      "B": "cell",
-      "C": "transformer",
-      "D": "generator"
+      "A": "0.25 x 10 ⁻³ rads ⁻¹",
+      "B": "0.25 x 10 ⁻¹ rads ⁻¹",
+      "C": "5.00 x 10² rads ⁻¹",
+      "D": "2.50 x 10³ rads ⁻¹"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 114,
     "subject": "Physics",
-    "topic": "Atomic Structure",
+    "topic": "Sound",
     "question_type": "multiple_choice",
-    "question_text": "The nucleus of an atom contains",
+    "question_text": "If a sound wave goes from a cold air region to a hot air region, its wavelength will...?",
     "options": {
-      "A": "electrons only",
-      "B": "protons and neutrons",
-      "C": "protons and electrons",
-      "D": "neutrons and electrons"
+      "A": "increase",
+      "B": "decrease",
+      "C": "decrease then increase",
+      "D": "remain constant"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 115,
     "subject": "Physics",
-    "topic": "Nuclear Physics",
+    "topic": "Stationary waves, strings & pipes",
     "question_type": "multiple_choice",
-    "question_text": "The half-life of a radioactive substance is the time taken for",
+    "question_text": "The lowest note emitted by a stretched string has a frequency of 40Hz. How many overtones are there between 40Hz and 180Hz?",
     "options": {
-      "A": "all its atoms to decay",
-      "B": "half of its undecayed nuclei to decay",
-      "C": "its mass to double",
-      "D": "its temperature to halve"
+      "A": "4",
+      "B": "3",
+      "C": "2",
+      "D": "1"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 116,
     "subject": "Physics",
-    "topic": "Nuclear Physics",
+    "topic": "Light & reflection",
     "question_type": "multiple_choice",
-    "question_text": "Which radiation has the greatest penetrating power among alpha, beta and gamma?",
+    "question_text": "A man stands 4 m in front of a plane mirror. If the mirror is moved 1 m towards the man, the distance between him and his new image is?",
     "options": {
-      "A": "Alpha",
-      "B": "Beta",
-      "C": "Gamma",
-      "D": "All are equal"
+      "A": "3m",
+      "B": "5m",
+      "C": "6m",
+      "D": "10m"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 117,
     "subject": "Physics",
-    "topic": "Electrostatics",
+    "topic": "Light & reflection",
     "question_type": "multiple_choice",
-    "question_text": "The instrument used to detect electric charge is",
+    "question_text": "The inside portion of part of a hollow metal sphere of diameter 20cm is polished. The portion will therefore form a?",
     "options": {
-      "A": "electroscope",
-      "B": "thermometer",
-      "C": "hydrometer",
-      "D": "manometer"
+      "A": "concave mirror of focal length 5cm",
+      "B": "concave mirror of focal length 10cm",
+      "C": "convex mirror of focal length 5cm",
+      "D": "convex mirror of focal length 10cm"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 118,
     "subject": "Physics",
-    "topic": "Gravitation",
+    "topic": "Refraction of light",
     "question_type": "multiple_choice",
-    "question_text": "The acceleration due to gravity near Earth's surface is approximately",
+    "question_text": "The velocities of light in air and glass are 3.0 x 10⁸ ms ⁻¹ and 2.0 x 10⁸ ms ⁻¹ respectively. If the angle of refraction is 30º, the sine of the angle of incidence is?",
     "options": {
-      "A": "1.6 m s⁻²",
-      "B": "4.9 m s⁻²",
-      "C": "9.8 m s⁻²",
-      "D": "98 m s⁻²"
+      "A": "0.33",
+      "B": "0.50",
+      "C": "0.67",
+      "D": "0.75"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 119,
     "subject": "Physics",
-    "topic": "Machines",
+    "topic": "Optical instruments",
     "question_type": "multiple_choice",
-    "question_text": "A machine has a mechanical advantage of 4 and an effort of 20 N. The load is",
+    "question_text": "An astronomical telescope is said to be in normal adjustment when the?",
     "options": {
-      "A": "5 N",
-      "B": "24 N",
-      "C": "80 N",
-      "D": "100 N"
+      "A": "eye is accommodated",
+      "B": "focal length of an object lens is longer than that of eye piece",
+      "C": "final image is at the near point of eye",
+      "D": "final image is at infinity"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 120,
     "subject": "Physics",
-    "topic": "Machines",
+    "topic": "Alternating current circuits",
     "question_type": "multiple_choice",
-    "question_text": "The efficiency of a machine is the ratio of",
+    "question_text": "A 2H inductor has negligible resistance and is connected to a 50/π Hz A.C supply. The reactance of the inductor is?",
     "options": {
-      "A": "input work to useful output work",
-      "B": "useful output work to input work",
-      "C": "load to distance only",
-      "D": "power to force"
+      "A": "200 Ω",
+      "B": "50 Ω",
+      "C": "100/π Ω",
+      "D": "25/π Ω"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Physics"
   },
   {
     "id": 121,
     "subject": "Biology",
-    "topic": "Cell Biology",
+    "topic": "Internal structure of flowering plants",
     "question_type": "multiple_choice",
-    "question_text": "The basic structural and functional unit of life is the",
+    "question_text": "One of the functions of the xylem is?",
     "options": {
-      "A": "tissue",
-      "B": "organ",
-      "C": "cell",
-      "D": "system"
+      "A": "strengthening the stem",
+      "B": "manufacturing food",
+      "C": "reducing loss of water",
+      "D": "conducting manufactured food"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 122,
     "subject": "Biology",
-    "topic": "Cell Biology",
+    "topic": "Flowers, pollination & fertilisation",
     "question_type": "multiple_choice",
-    "question_text": "The organelle responsible for aerobic respiration and much ATP production is the",
+    "question_text": "Which of the statements below is not characteristic of wind-pollinated flowers?",
     "options": {
-      "A": "ribosome",
-      "B": "mitochondrion",
-      "C": "vacuole",
-      "D": "chloroplast"
+      "A": "Stigmas are usually large and feathery",
+      "B": "Nectary is usually absent",
+      "C": "The pollen grains have rough spiny surfaces",
+      "D": "The flowers are not scented."
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 123,
     "subject": "Biology",
-    "topic": "Plant Nutrition",
+    "topic": "Vertebrates",
     "question_type": "multiple_choice",
-    "question_text": "Photosynthesis takes place mainly in the",
+    "question_text": "Some of the features of an animal are scales, teeth, nares, and backbone. The animal is likely to be a?",
     "options": {
-      "A": "nucleus",
-      "B": "chloroplast",
-      "C": "lysosome",
-      "D": "mitochondrion"
+      "A": "toad",
+      "B": "bird",
+      "C": "lizard",
+      "D": "rat"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 124,
     "subject": "Biology",
-    "topic": "Plant Nutrition",
+    "topic": "Food chains, food webs & energy flow",
     "question_type": "multiple_choice",
-    "question_text": "The green pigment that absorbs light energy in plants is",
+    "question_text": "Choose the sequence which represents the correct order of organisms in a food chain",
     "options": {
-      "A": "haemoglobin",
-      "B": "chlorophyll",
-      "C": "melanin",
-      "D": "keratin"
+      "A": "Grass, snake, toad, grasshopper, hawk",
+      "B": "Grass, grasshopper, toad, snake, hawk",
+      "C": "Grass, grasshopper, snake, toad, hawk.",
+      "D": "Grass, snake, grasshopper, toad, hawk"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 125,
     "subject": "Biology",
-    "topic": "Transport Across Membranes",
+    "topic": "Invertebrates",
     "question_type": "multiple_choice",
-    "question_text": "The movement of water molecules through a selectively permeable membrane is",
+    "question_text": "Flatworms and roundworms are said to be invertebrates because?",
     "options": {
-      "A": "diffusion",
-      "B": "osmosis",
-      "C": "active transport",
-      "D": "transpiration"
+      "A": "they are small animals",
+      "B": "they can live inside the vertebrates",
+      "C": "some of them are unicellular",
+      "D": "they have no backbones"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 126,
     "subject": "Biology",
-    "topic": "Photosynthesis",
+    "topic": "The cell & its environment: diffusion, osmosis, active transport",
     "question_type": "multiple_choice",
-    "question_text": "The process by which green plants manufacture food is",
+    "question_text": "When a Spirogyra cell is immersed in a salt solution more concentrated than its cell sap, it?",
     "options": {
-      "A": "respiration",
-      "B": "photosynthesis",
-      "C": "excretion",
-      "D": "fermentation"
+      "A": "remains unchanged",
+      "B": "takes tip water and burst",
+      "C": "absorbs a little water",
+      "D": "loses water and shrivels"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 127,
     "subject": "Biology",
-    "topic": "Circulatory System",
+    "topic": "Environmental pollution",
     "question_type": "multiple_choice",
-    "question_text": "Which blood cells are mainly responsible for oxygen transport?",
+    "question_text": "Which of the following is NOT regarded as a pollutant on land or in the air?",
     "options": {
-      "A": "White blood cells",
-      "B": "Red blood cells",
-      "C": "Platelets",
-      "D": "Lymphocytes only"
+      "A": "Smoke",
+      "B": "Nitrogen",
+      "C": "Noise",
+      "D": "Sulphur dioxide"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 128,
     "subject": "Biology",
-    "topic": "Circulatory System",
+    "topic": "Soil",
     "question_type": "multiple_choice",
-    "question_text": "The liquid component of blood is",
+    "question_text": "The initial volume of water poured into a bag of dry soil was 50 ml and the amount that drained through was 35 ml. The percentage water content of the fully soaked soil is therefore?",
     "options": {
-      "A": "plasma",
-      "B": "platelet",
-      "C": "haemoglobin",
-      "D": "fibrin"
+      "A": "46.7",
+      "B": "25.0",
+      "C": "20.0",
+      "D": "30.0"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 129,
     "subject": "Biology",
-    "topic": "Circulatory System",
+    "topic": "Invertebrates",
     "question_type": "multiple_choice",
-    "question_text": "The organ that pumps blood around the human body is the",
+    "question_text": "When the original king and queen of termites die, they are replaced by?",
     "options": {
-      "A": "liver",
-      "B": "kidney",
-      "C": "heart",
-      "D": "lung"
+      "A": "the king and queen of another colony",
+      "B": "some adult reproductives from the same colony",
+      "C": "some adult workers which are specially fed to breed",
+      "D": "developing nymphs nurtured as secondary reproductives"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 130,
     "subject": "Biology",
-    "topic": "Excretory System",
+    "topic": "Photosynthesis & mineral nutrition in plants",
     "question_type": "multiple_choice",
-    "question_text": "The functional unit of the kidney is the",
+    "question_text": "In demonstrating the importance of mineral elements in plants, the culture bottle must be darkened to?",
     "options": {
-      "A": "neuron",
-      "B": "nephron",
-      "C": "alveolus",
-      "D": "villus"
+      "A": "prevent algal growth in culture solution",
+      "B": "allow root growth",
+      "C": "prevent breakdown of mineral elements",
+      "D": "prevents photosynthesis in the root"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 131,
     "subject": "Biology",
-    "topic": "Respiratory System",
+    "topic": "Gaseous exchange & breathing",
     "question_type": "multiple_choice",
-    "question_text": "Gas exchange in human lungs occurs mainly in the",
+    "question_text": "In the mammalian respiratory system. exchange of gases occurs in the?",
     "options": {
-      "A": "trachea",
+      "A": "lungs",
       "B": "bronchi",
-      "C": "alveoli",
-      "D": "larynx"
+      "C": "bronchioles",
+      "D": "alveoli"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 132,
     "subject": "Biology",
-    "topic": "Digestive System",
+    "topic": "Transport in animals: heart, blood & lymph",
     "question_type": "multiple_choice",
-    "question_text": "The enzyme in saliva that begins starch digestion is",
+    "question_text": "Aged erythrocytes are destroyed in the?",
     "options": {
-      "A": "pepsin",
-      "B": "amylase",
-      "C": "lipase",
-      "D": "trypsin"
+      "A": "pancreas",
+      "B": "liver",
+      "C": "lymph nodes",
+      "D": "kidney"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 133,
     "subject": "Biology",
-    "topic": "Digestive System",
+    "topic": "Teeth, the alimentary canal & digestion",
     "question_type": "multiple_choice",
-    "question_text": "The main function of the small intestine is",
+    "question_text": "The villus in the small intestine is significant because it?",
     "options": {
-      "A": "storage of faeces",
-      "B": "absorption of digested nutrients",
-      "C": "production of urine",
-      "D": "pumping blood"
+      "A": "increases the surface area for absorption",
+      "B": "increases the surface area for digestion",
+      "C": "assists in mixing digested food",
+      "D": "assists in filtering undigested food"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 134,
     "subject": "Biology",
-    "topic": "Nutrition and Vitamins",
+    "topic": "Food, balanced diet & food tests",
     "question_type": "multiple_choice",
-    "question_text": "The vitamin essential for normal blood clotting is",
+    "question_text": "Which of the following food substances will produce a brick-red colour when warmed with Benedict's solution?",
     "options": {
-      "A": "vitamin A",
-      "B": "vitamin B₁",
-      "C": "vitamin C",
-      "D": "vitamin K"
+      "A": "Glucose",
+      "B": "Starch",
+      "C": "Egg White",
+      "D": "Maltose"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 135,
     "subject": "Biology",
-    "topic": "Nutrition and Vitamins",
+    "topic": "Transport in animals: heart, blood & lymph",
     "question_type": "multiple_choice",
-    "question_text": "The deficiency disease caused by lack of vitamin C is",
+    "question_text": "The blood vessel which carries blood from the alimentary canal to the liver is the?",
     "options": {
-      "A": "rickets",
-      "B": "scurvy",
-      "C": "beriberi",
-      "D": "night blindness"
+      "A": "hepatic artery",
+      "B": "hepatic vein",
+      "C": "hepatic portal vein",
+      "D": "mesenteric artery"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 136,
     "subject": "Biology",
     "topic": "Reproduction",
     "question_type": "multiple_choice",
-    "question_text": "The male reproductive cell in humans is the",
+    "question_text": "Which of the following is TRUE of the process of conjugation in Paramecium?",
     "options": {
-      "A": "ovum",
-      "B": "sperm cell",
-      "C": "zygote",
-      "D": "embryo"
+      "A": "Micronucleus disintegrates",
+      "B": "Each ex-conjugant divides only once",
+      "C": "Macro nucleus undergoes division",
+      "D": "Each micronucleus divides twice"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 137,
     "subject": "Biology",
-    "topic": "Reproduction",
+    "topic": "Environmental pollution",
     "question_type": "multiple_choice",
-    "question_text": "Fertilisation in humans normally occurs in the",
+    "question_text": "People who suck petrol with their mouths run the risk of increasing in their blood the concentration of",
     "options": {
-      "A": "uterus",
-      "B": "oviduct",
-      "C": "vagina",
-      "D": "cervix"
+      "A": "iron",
+      "B": "lead",
+      "C": "calcium",
+      "D": "magnesium"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 138,
     "subject": "Biology",
-    "topic": "Reproduction",
+    "topic": "Diseases & parasites",
     "question_type": "multiple_choice",
-    "question_text": "The structure that connects a foetus to the placenta is the",
+    "question_text": "Which of the following is a measure for the control of bilharzia?",
     "options": {
-      "A": "ureter",
-      "B": "umbilical cord",
-      "C": "trachea",
-      "D": "oesophagus"
+      "A": "Cutting low bushes around homes",
+      "B": "Application of molluscicides in water bodies",
+      "C": "Screening windows and doors with mosquito nets",
+      "D": "Application of herbicides in water bodies"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 139,
     "subject": "Biology",
-    "topic": "Genetics",
+    "topic": "Support & movement in animals",
     "question_type": "multiple_choice",
-    "question_text": "The basic unit of inheritance is the",
+    "question_text": "The appendicular skeleton is composed of the pectoral girdle?",
     "options": {
-      "A": "tissue",
-      "B": "gene",
-      "C": "organ",
-      "D": "chromosome pair only"
+      "A": "pelvic girdle, fore and hind limbs",
+      "B": "pelvic girdle and fore limbs",
+      "C": "lumbar vertebrae and pelvic girdle",
+      "D": "lumbar vertebrae, fore and hind limbs"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 140,
     "subject": "Biology",
-    "topic": "Genetics",
+    "topic": "Adaptation for survival & behaviour",
     "question_type": "multiple_choice",
-    "question_text": "The physical appearance of an organism is its",
+    "question_text": "A freshwater plant such as water lily can solve the problem of buoyancy by the possession of?",
     "options": {
-      "A": "genotype",
-      "B": "phenotype",
-      "C": "allele",
-      "D": "genome only"
+      "A": "aerenchyma tissues",
+      "B": "dissected leaves",
+      "C": "thin cell walls of the epidermis",
+      "D": "water-repelling epidermis"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 141,
     "subject": "Biology",
-    "topic": "Genetics and Chromosomes",
+    "topic": "Sense organs",
     "question_type": "multiple_choice",
-    "question_text": "In humans, the normal number of chromosomes in a body cell is",
+    "question_text": "The correct sequence for the perception of smell in mammals is?",
     "options": {
-      "A": "23",
-      "B": "44",
-      "C": "46",
-      "D": "48"
+      "A": "chemicals --> olfactory nerve endings --> brain",
+      "B": "dissolved chemicals --> nasal sensory cells --> brain",
+      "C": "chemicals --> mucus membrane sensory cells --> brain",
+      "D": "dissolved chemicals --> sensory cells --> olfactory nerve --> brain"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 142,
     "subject": "Biology",
-    "topic": "Cell Division",
+    "topic": "Populations, sampling & succession",
     "question_type": "multiple_choice",
-    "question_text": "The process by which a cell divides to produce two genetically similar daughter cells is",
+    "question_text": "I. High birth rate and high immigration rate\nII. Low birth rate and high immigration rate\nIII. Low mortality rate and low emigration rate\nIV. High mortality rate and high emigration rate.\nWhich combination of the above can cause rapid over-crowding in climax biotic communities and human settlements?",
     "options": {
-      "A": "meiosis",
-      "B": "mitosis",
-      "C": "fertilisation",
-      "D": "mutation"
+      "A": "II and III",
+      "B": "I and III",
+      "C": "I and IV",
+      "D": "I and II"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 143,
     "subject": "Biology",
-    "topic": "Cell Division",
+    "topic": "Populations, sampling & succession",
     "question_type": "multiple_choice",
-    "question_text": "Meiosis is important because it",
+    "question_text": "The number of plant species obtained from a population study of a garden is as follows: Guinea grass (15), Ipomoea spp (5), Sida spp (7) and Imperata spp (23)\nWhat is the percentage of occurrence of Imperata spp?",
     "options": {
-      "A": "doubles the chromosome number in gametes",
-      "B": "produces haploid cells",
-      "C": "prevents variation",
-      "D": "produces identical body cells only"
+      "A": "35%",
+      "B": "16%",
+      "C": "46%",
+      "D": "23%"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 144,
     "subject": "Biology",
-    "topic": "Ecology",
+    "topic": "The cell & its environment: diffusion, osmosis, active transport",
     "question_type": "multiple_choice",
-    "question_text": "Which of the following is a decomposer?",
+    "question_text": "When a marine fish was taken from the ocean and put in a tank of fresh water, it died after a short period because?",
     "options": {
-      "A": "Grass",
-      "B": "Mushroom",
-      "C": "Goat",
-      "D": "Hawk"
+      "A": "the tank was too small compared to the large-ocean",
+      "B": "the body cells of the fish swelled and burst as a result of the hypotonic fresh water",
+      "C": "the body cells of the fish shrank as their sap was hypertonic to the freshwater",
+      "D": "there was no food in the tank, so the fish starved"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 145,
     "subject": "Biology",
-    "topic": "Ecology",
+    "topic": "Chromosomes, DNA & sex linkage",
     "question_type": "multiple_choice",
-    "question_text": "Organisms that make their own organic food are called",
+    "question_text": "If a DNA strand has a base sequence TCA, its complementary strand must be?",
     "options": {
-      "A": "consumers",
-      "B": "decomposers",
-      "C": "autotrophs",
-      "D": "parasites"
+      "A": "ATG",
+      "B": "TAG",
+      "C": "GAT",
+      "D": "AGT"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 146,
     "subject": "Biology",
-    "topic": "Ecology",
+    "topic": "The nervous system",
     "question_type": "multiple_choice",
-    "question_text": "The first trophic level in a typical grazing food chain consists of",
+    "question_text": "The two key cations involved in the action potential of nervous transmissions are?",
     "options": {
-      "A": "carnivores",
-      "B": "producers",
-      "C": "decomposers",
-      "D": "secondary consumers"
+      "A": "Na+ and Fe2+",
+      "B": "Mg2+ and K+",
+      "C": "Na+ and K+",
+      "D": "Fe2+ and Mg2+"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 147,
     "subject": "Biology",
-    "topic": "Ecological Interactions",
+    "topic": "Vertebrates",
     "question_type": "multiple_choice",
-    "question_text": "The relationship in which both organisms benefit is",
+    "question_text": "I. Rattus rattus <br> II. Agama agama <br> III. Bufo regularis <br> IV. Tilapia zillii <br> The order of evolutionary advancement of the above vertebrates is?",
     "options": {
-      "A": "parasitism",
-      "B": "mutualism",
-      "C": "competition",
-      "D": "predation"
+      "A": "I, II, III, IV",
+      "B": "I, IV, III, II",
+      "C": "II, III, IV, I",
+      "D": "IV, III, II, I"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 148,
     "subject": "Biology",
-    "topic": "Evolution",
+    "topic": "Hormones in animals",
     "question_type": "multiple_choice",
-    "question_text": "The gradual change in inherited characteristics of populations over generations is",
+    "question_text": "Which of the following produces both hormones and enzymes?",
     "options": {
-      "A": "respiration",
-      "B": "evolution",
-      "C": "digestion",
-      "D": "excretion"
+      "A": "Ileum",
+      "B": "Pancreas",
+      "C": "Gall bladder",
+      "D": "Kidney"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 149,
     "subject": "Biology",
-    "topic": "Homeostasis",
+    "topic": "Excretion",
     "question_type": "multiple_choice",
-    "question_text": "The process by which organisms maintain a stable internal environment is",
+    "question_text": "The correct sequence of the movement of urea during urine formation is?",
     "options": {
-      "A": "homeostasis",
-      "B": "locomotion",
-      "C": "reproduction",
-      "D": "adaptation only"
+      "A": "glomerulus ---> Bowman's capsule -> convoluted tubule ---> Henle's loop -> collecting- tubule",
+      "B": "glomerulus -> Bowman's capsule -> convoluted tubule -> Henle's loop -> convoluted tubule -> collecting tubule",
+      "C": "convoluted tubule -> glomerulus --> Nettle's loop -> Bowman's capsule->collecting tubule",
+      "D": "convoluted tubule -> Bowman's capsule -> Henle's loop -7> glomerulus -> collecting tubule"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 150,
     "subject": "Biology",
-    "topic": "Endocrine System",
+    "topic": "Teeth, the alimentary canal & digestion",
     "question_type": "multiple_choice",
-    "question_text": "The hormone that lowers blood glucose concentration is",
+    "question_text": "The order of passage of food in the digestive system is",
     "options": {
-      "A": "adrenaline",
-      "B": "insulin",
-      "C": "thyroxine",
-      "D": "glucagon"
+      "A": "ileum --> caecum ->large intestine -> rectum",
+      "B": "ileum --> colon --> caecum -> rectum",
+      "C": "large intestine --> ileum -> caecum -> rectum",
+      "D": "colon -> caecum -> ileum -> rectum"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 151,
     "subject": "Biology",
-    "topic": "Transport in Plants",
+    "topic": "Soil",
     "question_type": "multiple_choice",
-    "question_text": "The part of a plant responsible mainly for absorption of water and mineral salts is the",
+    "question_text": "Mass of a crucible = 10 g<br> Mass of a crucible and soil before heating = 29 g<br> Mass of a crucible and soil after heating = 18 g<br> From the information above, determine the percentage of water in the given soil sample.",
     "options": {
-      "A": "flower",
-      "B": "root hair region",
-      "C": "fruit",
-      "D": "leaf blade"
+      "A": "20%",
+      "B": "25%",
+      "C": "40%",
+      "D": "60%"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 152,
     "subject": "Biology",
-    "topic": "Transport in Plants",
+    "topic": "Excretion",
     "question_type": "multiple_choice",
-    "question_text": "The tissue that transports water and mineral salts in vascular plants is",
+    "question_text": "I. Stomata --> Spirogyra\nII. Alveoli --> Earthworm\nIII. Malpighian tubule -> Mammal\nIV. Contractile vacuole -> Protozoa\nWhich of the above structures is correctly matched with the organisms in which it is found?",
     "options": {
-      "A": "phloem",
-      "B": "xylem",
-      "C": "epidermis",
-      "D": "cortex only"
+      "A": "II",
+      "B": "I",
+      "C": "IV",
+      "D": "III"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 153,
     "subject": "Biology",
-    "topic": "Transport in Plants",
+    "topic": "Gaseous exchange & breathing",
     "question_type": "multiple_choice",
-    "question_text": "The tissue that transports manufactured food in plants is",
+    "question_text": "The sequence of the one-way gaseous exchange mechanism in a fish is?",
     "options": {
-      "A": "xylem",
-      "B": "phloem",
-      "C": "cambium only",
-      "D": "cuticle"
+      "A": "mouth --> operculum -> gills",
+      "B": "mouth -> gills > operculum",
+      "C": "operculum > gills -> mouth",
+      "D": "gills -> operculum --> mouth"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 154,
     "subject": "Biology",
-    "topic": "Transport in Plants",
+    "topic": "Transport in animals: heart, blood & lymph",
     "question_type": "multiple_choice",
-    "question_text": "Loss of water vapour from the aerial parts of plants is called",
+    "question_text": "Which of the following is true in blood transfusion?",
     "options": {
-      "A": "translocation",
-      "B": "transpiration",
-      "C": "germination",
-      "D": "pollination"
+      "A": "A person of blood group AB can donate blood only to another person of blood group AB",
+      "B": "Persons of blood groups A and B can donate or receive blood from each other",
+      "C": "A person of blood group AB can receive blood only from persons of blood group A or B",
+      "D": "A person of blood group O can donate only to a person of blood group O"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 155,
     "subject": "Biology",
-    "topic": "Reproduction in Plants",
+    "topic": "Adaptation for survival & behaviour",
     "question_type": "multiple_choice",
-    "question_text": "The transfer of pollen from anther to stigma is",
+    "question_text": "The plants that grow in deserts or very dry areas are referred to as?",
     "options": {
-      "A": "fertilisation",
-      "B": "pollination",
-      "C": "germination",
-      "D": "dispersal"
+      "A": "hydrophytes",
+      "B": "epiphytes",
+      "C": "xerophytes",
+      "D": "mesophytes"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 156,
     "subject": "Biology",
-    "topic": "Reproduction in Plants",
+    "topic": "Arthropods & insects",
     "question_type": "multiple_choice",
-    "question_text": "The part of a flower that develops into a fruit after fertilisation is usually the",
+    "question_text": "The most abundant group of organisms in the animal kingdom?",
     "options": {
-      "A": "ovary",
-      "B": "anther",
-      "C": "stigma",
-      "D": "sepal"
+      "A": "Mammalia",
+      "B": "Aves",
+      "C": "Insecta",
+      "D": "Annelida"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 157,
     "subject": "Biology",
-    "topic": "Diseases and Immunity",
+    "topic": "Plant responses & plant hormones",
     "question_type": "multiple_choice",
-    "question_text": "Which of the following diseases is caused by a virus?",
+    "question_text": "The movement of part of a plant in response to external stimulus of no particular direction is?",
     "options": {
-      "A": "Tuberculosis",
-      "B": "Malaria",
-      "C": "Influenza",
-      "D": "Ringworm"
+      "A": "taxism",
+      "B": "tropism",
+      "C": "haptotropic movement",
+      "D": "nastic movement"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 158,
     "subject": "Biology",
-    "topic": "Diseases and Immunity",
+    "topic": "Evolution",
     "question_type": "multiple_choice",
-    "question_text": "Malaria is transmitted to humans by the bite of an infected",
+    "question_text": "The mutation theory of organic evolution was propounded by?",
     "options": {
-      "A": "male Anopheles mosquito",
-      "B": "female Anopheles mosquito",
-      "C": "housefly",
-      "D": "tsetse fly"
+      "A": "Gregor Mendel",
+      "B": "Hugo de Vries",
+      "C": "Jean Lamarck",
+      "D": "Charles Darwin"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 159,
     "subject": "Biology",
-    "topic": "Diseases and Immunity",
+    "topic": "Genetics: Mendel & inheritance",
     "question_type": "multiple_choice",
-    "question_text": "The main function of white blood cells is",
+    "question_text": "If both parents are heterozygous for a trait. the probability that an offspring will be recessive for that trait is?",
     "options": {
-      "A": "oxygen transport",
-      "B": "defence against infection",
-      "C": "blood clot formation only",
-      "D": "transport of digested fat only"
+      "A": "1/2",
+      "B": "1/4",
+      "C": "1",
+      "D": "3/4"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   },
   {
     "id": 160,
     "subject": "Biology",
-    "topic": "Ecology",
+    "topic": "Transport in animals: heart, blood & lymph",
     "question_type": "multiple_choice",
-    "question_text": "The natural environment in which an organism lives is its",
+    "question_text": "Blood circulation in a mammal is said to be double because?",
     "options": {
-      "A": "niche",
-      "B": "habitat",
-      "C": "population",
-      "D": "community"
+      "A": "it passes twice through the heart in a complete circuit",
+      "B": "it moves in both arteries and veins",
+      "C": "it circulates in both the heart and other organs",
+      "D": "the heart contains auricles and ventricles"
     },
     "marks": 1,
-    "source_label": "Original UTME-style practice question"
+    "source_label": "2021 JAMB UTME Past Question — Biology"
   }
 ];

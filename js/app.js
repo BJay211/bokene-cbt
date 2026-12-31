@@ -1030,7 +1030,7 @@
       var badges = "";
       if (exam.id === "utme-practice-mock" || exam.id === "organic-chem-2") badges += '<span class="featured-badge">New</span>';
       badges += exam.builtin ? '<span class="builtin-badge">Built-in</span>' : '<span class="custom-badge">Custom</span>';
-      if (multi) badges += '<span class="mock-badge">UTME-style Mock</span>';
+      if (multi) badges += '<span class="mock-badge">' + escapeHtml(exam.mockLabel || "Multi-Subject Mock") + "</span>";
       var desc = exam.description || (n + " multiple-choice questions.");
       var sourceLine = "";
       if (exam.sourceNote) sourceLine = '<p class="exam-source">' + escapeHtml(exam.sourceNote) + "</p>";
@@ -1128,9 +1128,9 @@
     if (multi) {
       els.startEyebrow.textContent = (exam.mockLabel || "Multi-Subject Mock") + " · Multi-Subject · CBT Practice Examination";
       els.startTitle.textContent = exam.title;
-      els.startSubtitle.textContent = exam.mockLabel === "UTME-style Mock"
+      els.startSubtitle.textContent = exam.subtitle || (exam.mockLabel === "UTME-style Mock"
         ? "CUSTOM " + n + "-QUESTION UTME-STYLE PRACTICE MOCK"
-        : "MULTI-SUBJECT PRACTICE EXAMINATION";
+        : "MULTI-SUBJECT PRACTICE EXAMINATION");
       if (exam.sourceNote) {
         els.startRef.innerHTML = "Source note: <strong>" + escapeHtml(exam.sourceNote) + "</strong>";
       } else {
@@ -2089,7 +2089,7 @@
     var multi = attemptIsMulti(attempt);
 
     els.resultsEyebrow.textContent = multi
-      ? "Results · Multi-Subject · " + (attempt.mockLabel || "UTME-style Mock")
+      ? "Results · Multi-Subject · " + (attempt.mockLabel || "Multi-Subject Mock")
       : "Results · " + attempt.subject + " · " + (attempt.topic || "General");
     els.resultsTitleMain.textContent = attempt.title;
     els.resultsSub.textContent =
